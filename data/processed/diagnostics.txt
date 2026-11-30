@@ -1,17 +1,17 @@
-[GB] Opinion polling for the next United Kingdom general election  (rev 1388532169)  window 2024-07-04 .. open
-   + T00 rows= 297 [National poll results > 2026] selected
+[GB] Opinion polling for the next United Kingdom general election  (rev 1388855097)  window 2024-07-04 .. open
+   + T00 rows= 298 [National poll results > 2026] selected
    + T01 rows= 290 [National poll results > 2025] selected
    + T02 rows=  54 [National poll results > 2024] selected
      T03 rows=  15 [Sub-national poll results > Wales] excluded heading
      T06 rows=   9 [Sub-national poll results > England > London] excluded heading
-     polls kept: 627  | start result: yes
-[GB] Opinion polling for the next United Kingdom general election  (rev 1388532169)  window 2024-07-04 .. open
-   + T00 rows= 297 [National poll results > 2026] selected
+     polls kept: 628  | start result: yes
+[GB] Opinion polling for the next United Kingdom general election  (rev 1388855097)  window 2024-07-04 .. open
+   + T00 rows= 298 [National poll results > 2026] selected
    + T01 rows= 290 [National poll results > 2025] selected
    + T02 rows=  54 [National poll results > 2024] selected
      T03 rows=  15 [Sub-national poll results > Wales] excluded heading
      T06 rows=   9 [Sub-national poll results > England > London] excluded heading
-     polls kept: 627  | start result: yes
+     polls kept: 628  | start result: yes
 [GB] Opinion polling for the 2024 United Kingdom general election  (rev 1363820081)  window 2019-12-12 .. 2024-07-04
    + T00 rows= 329 [National poll results > 2024] selected
    + T01 rows= 403 [National poll results > 2023] selected
@@ -120,7 +120,7 @@
      joint lists: United Kingdom Independence Party + Green parties in the Uni x30 -> None
      joint lists: Scottish National Party + Green Parties in the United Kingdo x1 -> None
      joint lists: Scottish National Party + UK Independence Party + Green part x14 -> None; Scottish National Party + Plaid Cymru x70 -> Scottish National Party
-[GB] history: 9 cycles, 6300 polls, 11 series, 10 government periods (10 matched to a series)
+[GB] history: 9 cycles, 6301 polls, 11 series, 10 government periods (10 matched to a series)
 [IE] Next Irish general election  (rev 1386790578)  window 2024-11-29 .. open
    + T01 rows=  46 [Opinion polls > Polls] selected
      polls kept: 45  | start result: yes
@@ -519,15 +519,15 @@
      T00 rows=  42 [Results] no date column
      polls kept: 0  | start result: MISSING | end result: MISSING
 [DK] history: 6 cycles, 1162 polls, 14 series, 6 government periods (6 matched to a series)
-[SE] 2030 Swedish general election  (rev 1388282088)  window 2026-09-13 .. open
+[SE] 2030 Swedish general election  (rev 1388868133)  window 2026-09-13 .. open
      T00 rows=   8 [Political parties] no date column
-   + T01 rows=  15 [Opinion polls > 2026] selected
+   + T01 rows=  16 [Opinion polls > 2026] selected
      T02 rows=   5 [Opinion polls > Seat projections] excluded heading
      T03 rows=   5 [Opinion polls > Leadership polling] excluded heading
      polls kept: 14  | start result: yes
-[SE] 2030 Swedish general election  (rev 1388282088)  window 2026-09-13 .. open
+[SE] 2030 Swedish general election  (rev 1388868133)  window 2026-09-13 .. open
      T00 rows=   8 [Political parties] no date column
-   + T01 rows=  15 [Opinion polls > 2026] selected
+   + T01 rows=  16 [Opinion polls > 2026] selected
      T02 rows=   5 [Opinion polls > Seat projections] excluded heading
      T03 rows=   5 [Opinion polls > Leadership polling] excluded heading
      polls kept: 14  | start result: yes
@@ -777,7 +777,7 @@
      T02 rows=   7 [Results > By constituency] no date column
      polls kept: 0  | start result: MISSING | end result: MISSING
 [IS] history: 7 cycles, 469 polls, 14 series, 11 government periods (11 matched to a series)
-[EE] Opinion polling for the next Estonian parliamentary election  (rev 1388472429)  window 2023-03-05 .. open
+[EE] Opinion polling for the next Estonian parliamentary election  (rev 1388844716)  window 2023-03-05 .. open
    + T00 rows=  66 [Polling results > 2026] selected
    + T01 rows=  76 [Polling results > 2025] selected
    + T02 rows=  76 [Polling results > 2024] selected
@@ -785,7 +785,7 @@
      T04 rows=  23 [Demographics > Estonians] excluded heading
      T05 rows=  24 [Demographics > Other nationalities] excluded heading
      polls kept: 270  | start result: yes
-[EE] Opinion polling for the next Estonian parliamentary election  (rev 1388472429)  window 2023-03-05 .. open
+[EE] Opinion polling for the next Estonian parliamentary election  (rev 1388844716)  window 2023-03-05 .. open
    + T00 rows=  66 [Polling results > 2026] selected
    + T01 rows=  76 [Polling results > 2025] selected
    + T02 rows=  76 [Polling results > 2024] selected
@@ -950,25 +950,25 @@
      polls kept: 0  | start result: MISSING | end result: MISSING
      joint lists: Social Democratic Party of Lithuania + Social Democratic Lab x53 -> Social Democratic Party of Lithuania
 [LT] history: 3 cycles, 290 polls, 15 series, 7 government periods (7 matched to a series)
-[ES] Opinion polling for the 2026 Spanish general election  (rev 1388681946)  window 2023-07-23 .. open
-   + T00 rows= 154 [Electoral polling > Nationwide polling > Voting intention estimates > ] selected
+[ES] Opinion polling for the 2026 Spanish general election  (rev 1388844433)  window 2023-07-23 .. open
+   + T00 rows= 160 [Electoral polling > Nationwide polling > Voting intention estimates > ] selected
    + T01 rows= 159 [Electoral polling > Nationwide polling > Voting intention estimates > ] selected
    + T02 rows= 178 [Electoral polling > Nationwide polling > Voting intention estimates > ] selected
      T03 rows= 237 [Electoral polling > Nationwide polling > Voting preferences] excluded heading
      T05 rows=  16 [Electoral polling > Nationwide polling > Victory likelihood] excluded heading
      T06 rows=   9 [Electoral polling > Nationwide polling > Senate projections] excluded heading
      T07 rows=  35 [Preferred government] excluded heading
-     polls kept: 481  | start result: MISSING
-     joint lists: FA + FV x75 -> FA
-[ES] Opinion polling for the 2026 Spanish general election  (rev 1388681946)  window 2023-07-23 .. open
-   + T00 rows= 154 [Electoral polling > Nationwide polling > Voting intention estimates > ] selected
+     polls kept: 487  | start result: MISSING
+     joint lists: FA + FV x79 -> FA
+[ES] Opinion polling for the 2026 Spanish general election  (rev 1388844433)  window 2023-07-23 .. open
+   + T00 rows= 160 [Electoral polling > Nationwide polling > Voting intention estimates > ] selected
    + T01 rows= 159 [Electoral polling > Nationwide polling > Voting intention estimates > ] selected
    + T02 rows= 178 [Electoral polling > Nationwide polling > Voting intention estimates > ] selected
      T03 rows= 237 [Electoral polling > Nationwide polling > Voting preferences] excluded heading
      T05 rows=  16 [Electoral polling > Nationwide polling > Victory likelihood] excluded heading
      T06 rows=   9 [Electoral polling > Nationwide polling > Senate projections] excluded heading
      T07 rows=  35 [Preferred government] excluded heading
-     polls kept: 481  | start result: MISSING
+     polls kept: 487  | start result: MISSING
 [ES] Opinion polling for the 2023 Spanish general election  (rev 1381583414)  window 2019-11-10 .. 2023-07-23
    + T00 rows= 169 [Electoral polling > Nationwide polling > Voting intention estimates > ] selected
    + T01 rows=  53 [Electoral polling > Nationwide polling > Voting intention estimates > ] selected
@@ -1043,8 +1043,8 @@
      T03 rows=  14 [Electoral polling > Nationwide polling > Victory likelihood] excluded heading
      T04 rows=   9 [Electoral polling > Sub-national polling > Catalonia] excluded heading
      polls kept: 83  | start result: yes | end result: yes
-     joint lists: FA + FV x75 -> FA
-[ES] history: 11 cycles, 3239 polls, 14 series, 10 government periods (10 matched to a series)
+     joint lists: FA + FV x79 -> FA
+[ES] history: 11 cycles, 3245 polls, 14 series, 10 government periods (10 matched to a series)
 [PT] Opinion polling for the next Portuguese legislative election  (rev 1387780960)  window 2025-05-18 .. open
    + T00 rows=  56 [Nationwide polling > Polling] selected
      T02 rows=  34 [Leadership polls > Preferred prime minister] excluded heading
@@ -1116,7 +1116,7 @@
      polls kept: 76  | start result: yes | end result: yes
      joint lists: PSD + CDS–PP x4 -> None
 [PT] history: 9 cycles, 988 polls, 13 series, 9 government periods (9 matched to a series)
-[IT] Opinion polling for the next Italian general election  (rev 1388688870)  window 2022-09-25 .. open
+[IT] Opinion polling for the next Italian general election  (rev 1388857861)  window 2022-09-25 .. open
      T00 rows=  11 [Polling aggregations > Party vote aggregations] no pollster/sample column
      T01 rows=   6 [Polling aggregations > Party seats aggregations > Chamber of Deputies] no pollster/sample column
    + T07 rows=  55 [Party vote > 2026] selected
@@ -1127,10 +1127,10 @@
    + T12 rows=  84 [Party vote > 2024] selected
    + T13 rows= 395 [Party vote > 2023] selected
    + T14 rows=  84 [Party vote > 2022] selected
-     T15 rows=   7 [Seat projections > Seat projections with the Rosatellum electoral law ] excluded heading
-     T18 rows=  30 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
-     T19 rows=  15 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
-     T25 rows=  85 [Government approval rating > 2026] excluded heading
+     T15 rows=  30 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
+     T16 rows=  15 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
+     T22 rows=   7 [Seat projections > Seat projections with the Rosatellum electoral law ] excluded heading
+     T25 rows=  86 [Government approval rating > 2026] excluded heading
      T26 rows=  59 [Government approval rating > 2025] excluded heading
      T27 rows=   5 [Government approval rating > 2024] excluded heading
      T28 rows=   5 [Giorgia Meloni approval rating > 2026] excluded heading
@@ -1148,7 +1148,7 @@
      T84 rows=  25 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
      T86 rows=  14 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
      polls kept: 1181  | start result: yes
-[IT] Opinion polling for the next Italian general election  (rev 1388688870)  window 2022-09-25 .. open
+[IT] Opinion polling for the next Italian general election  (rev 1388857861)  window 2022-09-25 .. open
      T00 rows=  11 [Polling aggregations > Party vote aggregations] no pollster/sample column
      T01 rows=   6 [Polling aggregations > Party seats aggregations > Chamber of Deputies] no pollster/sample column
    + T07 rows=  55 [Party vote > 2026] selected
@@ -1159,10 +1159,10 @@
    + T12 rows=  84 [Party vote > 2024] selected
    + T13 rows= 395 [Party vote > 2023] selected
    + T14 rows=  84 [Party vote > 2022] selected
-     T15 rows=   7 [Seat projections > Seat projections with the Rosatellum electoral law ] excluded heading
-     T18 rows=  30 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
-     T19 rows=  15 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
-     T25 rows=  85 [Government approval rating > 2026] excluded heading
+     T15 rows=  30 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
+     T16 rows=  15 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
+     T22 rows=   7 [Seat projections > Seat projections with the Rosatellum electoral law ] excluded heading
+     T25 rows=  86 [Government approval rating > 2026] excluded heading
      T26 rows=  59 [Government approval rating > 2025] excluded heading
      T27 rows=   5 [Government approval rating > 2024] excluded heading
      T28 rows=   5 [Giorgia Meloni approval rating > 2026] excluded heading
@@ -1279,14 +1279,14 @@
      joint lists: Democratic Party (Malta) + Democratic Alternative (Malta) x18 -> None
      joint lists: AD+PD + Momentum (political party) x15 -> AD+PD
 [MT] history: 4 cycles, 120 polls, 4 series, 4 government periods (4 matched to a series)
-[GR] Opinion polling for the next Greek parliamentary election  (rev 1387828463)  window 2023-06-25 .. open
-   + T00 rows= 347 [Voting intention estimates > Polling] selected
+[GR] Opinion polling for the next Greek parliamentary election  (rev 1388827886)  window 2023-06-25 .. open
+   + T00 rows= 348 [Voting intention estimates > Polling] selected
      T02 rows=   5 [Polling aggregations] no date column
-     polls kept: 342  | start result: yes
-[GR] Opinion polling for the next Greek parliamentary election  (rev 1387828463)  window 2023-06-25 .. open
-   + T00 rows= 347 [Voting intention estimates > Polling] selected
+     polls kept: 343  | start result: yes
+[GR] Opinion polling for the next Greek parliamentary election  (rev 1388827886)  window 2023-06-25 .. open
+   + T00 rows= 348 [Voting intention estimates > Polling] selected
      T02 rows=   5 [Polling aggregations] no date column
-     polls kept: 342  | start result: yes
+     polls kept: 343  | start result: yes
 [GR] Opinion polling for the June 2023 Greek parliamentary election  (rev 1267596607)  window 2023-05-21 .. 2023-06-25
    + T00 rows=  36 [Voting intention estimates > Polling] selected
      polls kept: 30  | start result: yes | end result: yes
@@ -1323,13 +1323,13 @@
    + T00 rows=  42 [Opinion polls] selected
      T01 rows=  32 [Results] no date column
      polls kept: 29  | start result: yes | end result: yes
-[GR] history: 12 cycles, 1944 polls, 31 series, 10 government periods (7 matched to a series)
-[PL] Opinion polling for the next Polish parliamentary election  (rev 1388272840)  window 2023-10-15 .. open
+[GR] history: 12 cycles, 1945 polls, 31 series, 10 government periods (7 matched to a series)
+[PL] Opinion polling for the next Polish parliamentary election  (rev 1388856520)  window 2023-10-15 .. open
    + T02 rows= 132 [Poll results > 2026] selected
    + T03 rows= 141 [Poll results > 2025] selected
    + T04 rows= 108 [Poll results > 2024] selected
    + T05 rows=  18 [Poll results > 2023] selected
-     T06 rows=  20 [Poll results > Alternative scenarios] excluded heading
+     T06 rows=  21 [Poll results > Alternative scenarios] excluded heading
      T07 rows=   6 [Local sample > Kraków] excluded heading
      T09 rows= 122 [Seat projection] excluded heading
      T10 rows=   5 [Senate seats projection] excluded heading
@@ -1340,12 +1340,12 @@
      T15 rows=  14 [Leadership polling > Law and Justice prime ministerial candidate prefe] excluded heading
      T16 rows=   6 [Leadership polling > Right-wing prime ministerial candidate preference] excluded heading
      polls kept: 371  | start result: yes
-[PL] Opinion polling for the next Polish parliamentary election  (rev 1388272840)  window 2023-10-15 .. open
+[PL] Opinion polling for the next Polish parliamentary election  (rev 1388856520)  window 2023-10-15 .. open
    + T02 rows= 132 [Poll results > 2026] selected
    + T03 rows= 141 [Poll results > 2025] selected
    + T04 rows= 108 [Poll results > 2024] selected
    + T05 rows=  18 [Poll results > 2023] selected
-     T06 rows=  20 [Poll results > Alternative scenarios] excluded heading
+     T06 rows=  21 [Poll results > Alternative scenarios] excluded heading
      T07 rows=   6 [Local sample > Kraków] excluded heading
      T09 rows= 122 [Seat projection] excluded heading
      T10 rows=   5 [Senate seats projection] excluded heading
