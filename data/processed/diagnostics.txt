@@ -301,8 +301,8 @@
      T02 rows=  15 [Results] no date column
      polls kept: 0  | start result: MISSING | end result: MISSING
 [LU] history: 2 cycles, 14 polls, 8 series, 3 government periods (3 matched to a series)
-[DE] Opinion polling for the next German federal election  (rev 1390269523)  window 2025-02-23 .. open
-   + T00 rows= 235 [Poll results > 2026] selected
+[DE] Opinion polling for the next German federal election  (rev 1391099729)  window 2025-02-23 .. open
+   + T00 rows= 237 [Poll results > 2026] selected
    + T01 rows= 206 [Poll results > 2025] selected
      T02 rows=  88 [Poll results > CDU and CSU] excluded heading
      T07 rows=   6 [By state > Mecklenburg-Vorpommern] excluded heading
@@ -313,9 +313,9 @@
      T16 rows=  50 [Constituency projections > Constituency pluralities] excluded heading
      T17 rows=  22 [Constituency projections > By probability] excluded heading
      T18 rows=  22 [Constituency projections > Second place] excluded heading
-     polls kept: 439  | start result: yes
-[DE] Opinion polling for the next German federal election  (rev 1390269523)  window 2025-02-23 .. open
-   + T00 rows= 235 [Poll results > 2026] selected
+     polls kept: 441  | start result: yes
+[DE] Opinion polling for the next German federal election  (rev 1391099729)  window 2025-02-23 .. open
+   + T00 rows= 237 [Poll results > 2026] selected
    + T01 rows= 206 [Poll results > 2025] selected
      T02 rows=  88 [Poll results > CDU and CSU] excluded heading
      T07 rows=   6 [By state > Mecklenburg-Vorpommern] excluded heading
@@ -326,7 +326,7 @@
      T16 rows=  50 [Constituency projections > Constituency pluralities] excluded heading
      T17 rows=  22 [Constituency projections > By probability] excluded heading
      T18 rows=  22 [Constituency projections > Second place] excluded heading
-     polls kept: 439  | start result: yes
+     polls kept: 441  | start result: yes
 [DE] Opinion polling for the 2025 German federal election  (rev 1389147806)  window 2021-09-26 .. 2025-02-23
    + T00 rows=  70 [Poll results > 2025] selected
    + T01 rows= 263 [Poll results > 2024] selected
@@ -409,17 +409,17 @@
      T04 rows=  17 [Results > Results by state > Constituency seats] no date column
      T05 rows=  17 [Results > Results by state > List seats] no date column
      polls kept: 7  | start result: MISSING | end result: yes
-[DE] history: 8 cycles, 4246 polls, 9 series, 8 government periods (8 matched to a series)
-[AT] Next Austrian legislative election  (rev 1389742288)  window 2024-09-29 .. open
-   + T00 rows=  50 [Opinion polls > Nationwide > 2026] selected
+[DE] history: 8 cycles, 4248 polls, 9 series, 8 government periods (8 matched to a series)
+[AT] Next Austrian legislative election  (rev 1391100655)  window 2024-09-29 .. open
+   + T00 rows=  52 [Opinion polls > Nationwide > 2026] selected
    + T01 rows=  51 [Opinion polls > Nationwide > 2025] selected
    + T02 rows=  20 [Opinion polls > Nationwide > 2024] selected
-     polls kept: 117  | start result: yes
-[AT] Next Austrian legislative election  (rev 1389742288)  window 2024-09-29 .. open
-   + T00 rows=  50 [Opinion polls > Nationwide > 2026] selected
+     polls kept: 119  | start result: yes
+[AT] Next Austrian legislative election  (rev 1391100655)  window 2024-09-29 .. open
+   + T00 rows=  52 [Opinion polls > Nationwide > 2026] selected
    + T01 rows=  51 [Opinion polls > Nationwide > 2025] selected
    + T02 rows=  20 [Opinion polls > Nationwide > 2024] selected
-     polls kept: 117  | start result: yes
+     polls kept: 119  | start result: yes
 [AT] Opinion polling for the 2024 Austrian legislative election  (rev 1322567643)  window 2019-09-29 .. 2024-09-29
    + T00 rows=  33 [Poll results > From June 2024 to now] selected
    + T01 rows= 122 [Poll results > From April 2023 to June 2024] selected
@@ -461,7 +461,7 @@
      T01 rows=  16 [Results] no date column
      T02 rows=  12 [Results > Results by state] no date column
      polls kept: 0  | start result: MISSING | end result: MISSING
-[AT] history: 7 cycles, 1073 polls, 15 series, 12 government periods (11 matched to a series)
+[AT] history: 7 cycles, 1075 polls, 15 series, 12 government periods (11 matched to a series)
 [DK] Next Danish general election  (rev 1390901118)  window 2026-03-24 .. open
    + T01 rows=  46 [Opinion polls > Nationwide polls] selected
      polls kept: 45  | start result: yes
@@ -1046,18 +1046,18 @@
      polls kept: 83  | start result: yes | end result: yes
      joint lists: FA + FV x79 -> FA
 [ES] history: 11 cycles, 3245 polls, 14 series, 10 government periods (10 matched to a series)
-[PT] Opinion polling for the next Portuguese legislative election  (rev 1390915243)  window 2025-05-18 .. open
+[PT] Opinion polling for the next Portuguese legislative election  (rev 1391120674)  window 2025-05-18 .. open
    + T00 rows=  60 [Nationwide polling > Polling] selected
      T02 rows=  38 [Leadership polls > Preferred prime minister] excluded heading
      T03 rows=  30 [Leadership polls > Party leaders' approval/disapproval ratings] excluded heading
-     T04 rows=  17 [Leadership polls > Party leaders' ratings] excluded heading
+     T04 rows=  18 [Leadership polls > Party leaders' ratings] excluded heading
      T05 rows=  45 [Leadership polls > Cabinet approval/disapproval ratings] excluded heading
      polls kept: 56  | start result: yes
-[PT] Opinion polling for the next Portuguese legislative election  (rev 1390915243)  window 2025-05-18 .. open
+[PT] Opinion polling for the next Portuguese legislative election  (rev 1391120674)  window 2025-05-18 .. open
    + T00 rows=  60 [Nationwide polling > Polling] selected
      T02 rows=  38 [Leadership polls > Preferred prime minister] excluded heading
      T03 rows=  30 [Leadership polls > Party leaders' approval/disapproval ratings] excluded heading
-     T04 rows=  17 [Leadership polls > Party leaders' ratings] excluded heading
+     T04 rows=  18 [Leadership polls > Party leaders' ratings] excluded heading
      T05 rows=  45 [Leadership polls > Cabinet approval/disapproval ratings] excluded heading
      polls kept: 56  | start result: yes
 [PT] Opinion polling for the 2025 Portuguese legislative election  (rev 1384307395)  window 2024-03-10 .. 2025-05-18
@@ -1117,82 +1117,92 @@
      polls kept: 76  | start result: yes | end result: yes
      joint lists: PSD + CDS–PP x4 -> None
 [PT] history: 9 cycles, 992 polls, 13 series, 9 government periods (9 matched to a series)
-[IT] Opinion polling for the next Italian general election  (rev 1390997378)  window 2022-09-25 .. open
-     T00 rows=  11 [Polling aggregations > Party vote aggregations] no pollster/sample column
-     T01 rows=   7 [Polling aggregations > Party seats aggregations > Chamber of Deputies] no pollster/sample column
-     T02 rows=   5 [Polling aggregations > Party seats aggregations > Senate of the Republ] no pollster/sample column
-   + T07 rows=  68 [Party vote > 2026] selected
-   + T08 rows= 218 [Party vote > 2026] selected
-   + T09 rows= 220 [Party vote > 2025] selected
-   + T10 rows= 114 [Party vote > 2024] selected
-   + T11 rows=  54 [Party vote > 2024] selected
-   + T12 rows=  84 [Party vote > 2024] selected
-   + T13 rows= 395 [Party vote > 2023] selected
-   + T14 rows=  84 [Party vote > 2022] selected
-     T15 rows=  30 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
-     T16 rows=  15 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
-     T23 rows=   7 [Seat projections > Seat projections with the Rosatellum electoral law ] excluded heading
-     T26 rows=  91 [Government approval rating > 2026] excluded heading
-     T27 rows=  59 [Government approval rating > 2025] excluded heading
-     T28 rows=   5 [Government approval rating > 2024] excluded heading
-     T29 rows=   5 [Giorgia Meloni approval rating > 2026] excluded heading
-     T36 rows=   5 [Preferred Prime Minister > Meloni vs. Schlein] excluded heading
-     T43 rows=  56 [Centre-left coalition primaries > Leadership election] excluded heading
-     T44 rows=  30 [Centre-left coalition primaries > Leadership election] excluded heading
-     T45 rows=  17 [Centre-left coalition primaries > Under Schlein vs. Conte leadership] excluded heading
-     T48 rows=   5 [Centre-left coalition primaries > How to choose the candidate for Prim] excluded heading
-     T50 rows=  10 [Centre-left coalition primaries > How to choose the candidate for Prim] excluded heading
-     T51 rows=   5 [Hypothetical polls > Polling by age > Polling among 18–24-year-olds] excluded heading
-     T65 rows=  20 [Hypothetical polls > Polling by regions] only 0 party columns
-     T71 rows=   5 [Hypothetical polls > Polling by football team supported] excluded heading
-     T72 rows=   5 [Hypothetical polls > Polling by football team supported] excluded heading
-     T73 rows=   5 [Hypothetical polls > Polling for coalitions > CSX vs. CDX vs. FN vs. C] only 0 party columns
-     T79 rows=   9 [Hypothetical polls > Polling for coalitions > CSX vs. CDX (with ScN-PL] only 0 party columns
-     T82 rows=   7 [Hypothetical polls > Polling for coalitions > CSX (Schlein leader) vs.] only 0 party columns
-     T83 rows=   6 [Hypothetical polls > Polling for coalitions > CSX (Conte leader) vs. C] only 0 party columns
-     T91 rows=  11 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
-     T92 rows=   5 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
-     T93 rows=  25 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
-     T95 rows=  14 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
-     polls kept: 1194  | start result: yes
-[IT] Opinion polling for the next Italian general election  (rev 1390997378)  window 2022-09-25 .. open
-     T00 rows=  11 [Polling aggregations > Party vote aggregations] no pollster/sample column
-     T01 rows=   7 [Polling aggregations > Party seats aggregations > Chamber of Deputies] no pollster/sample column
-     T02 rows=   5 [Polling aggregations > Party seats aggregations > Senate of the Republ] no pollster/sample column
-   + T07 rows=  68 [Party vote > 2026] selected
-   + T08 rows= 218 [Party vote > 2026] selected
-   + T09 rows= 220 [Party vote > 2025] selected
-   + T10 rows= 114 [Party vote > 2024] selected
-   + T11 rows=  54 [Party vote > 2024] selected
-   + T12 rows=  84 [Party vote > 2024] selected
-   + T13 rows= 395 [Party vote > 2023] selected
-   + T14 rows=  84 [Party vote > 2022] selected
-     T15 rows=  30 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
-     T16 rows=  15 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
-     T23 rows=   7 [Seat projections > Seat projections with the Rosatellum electoral law ] excluded heading
-     T26 rows=  91 [Government approval rating > 2026] excluded heading
-     T27 rows=  59 [Government approval rating > 2025] excluded heading
-     T28 rows=   5 [Government approval rating > 2024] excluded heading
-     T29 rows=   5 [Giorgia Meloni approval rating > 2026] excluded heading
-     T36 rows=   5 [Preferred Prime Minister > Meloni vs. Schlein] excluded heading
-     T43 rows=  56 [Centre-left coalition primaries > Leadership election] excluded heading
-     T44 rows=  30 [Centre-left coalition primaries > Leadership election] excluded heading
-     T45 rows=  17 [Centre-left coalition primaries > Under Schlein vs. Conte leadership] excluded heading
-     T48 rows=   5 [Centre-left coalition primaries > How to choose the candidate for Prim] excluded heading
-     T50 rows=  10 [Centre-left coalition primaries > How to choose the candidate for Prim] excluded heading
-     T51 rows=   5 [Hypothetical polls > Polling by age > Polling among 18–24-year-olds] excluded heading
-     T65 rows=  20 [Hypothetical polls > Polling by regions] only 0 party columns
-     T71 rows=   5 [Hypothetical polls > Polling by football team supported] excluded heading
-     T72 rows=   5 [Hypothetical polls > Polling by football team supported] excluded heading
-     T73 rows=   5 [Hypothetical polls > Polling for coalitions > CSX vs. CDX vs. FN vs. C] only 0 party columns
-     T79 rows=   9 [Hypothetical polls > Polling for coalitions > CSX vs. CDX (with ScN-PL] only 0 party columns
-     T82 rows=   7 [Hypothetical polls > Polling for coalitions > CSX (Schlein leader) vs.] only 0 party columns
-     T83 rows=   6 [Hypothetical polls > Polling for coalitions > CSX (Conte leader) vs. C] only 0 party columns
-     T91 rows=  11 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
-     T92 rows=   5 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
-     T93 rows=  25 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
-     T95 rows=  14 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
-     polls kept: 1194  | start result: yes
+[IT] Opinion polling for the next Italian general election  (rev 1391141762)  window 2022-09-25 .. open
+     T00 rows=  23 [Pollsters > Rankings > Doppia Cifra] no date column
+     T01 rows=  15 [Pollsters > Rankings > Polling Forecast] no date column
+     T02 rows=  20 [Pollsters > Rankings > PolitPro] no date column
+     T03 rows=  26 [Pollsters > House effects] not similar to main table (overlap 0.60, same section False)
+     T04 rows=  11 [Polling aggregations > Party vote aggregations] no pollster/sample column
+     T05 rows=   7 [Polling aggregations > Party seats aggregations > Chamber of Deputies] no pollster/sample column
+     T06 rows=   5 [Polling aggregations > Party seats aggregations > Senate of the Republ] no pollster/sample column
+   + T11 rows=  70 [Party vote > 2026] selected
+   + T12 rows= 218 [Party vote > 2026] selected
+   + T13 rows= 220 [Party vote > 2025] selected
+   + T14 rows= 114 [Party vote > 2024] selected
+   + T15 rows=  54 [Party vote > 2024] selected
+   + T16 rows=  84 [Party vote > 2024] selected
+   + T17 rows= 395 [Party vote > 2023] selected
+   + T18 rows=  84 [Party vote > 2022] selected
+     T19 rows=  30 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
+     T20 rows=  15 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
+     T27 rows=   7 [Seat projections > Seat projections with the Rosatellum electoral law ] excluded heading
+     T30 rows=  91 [Government approval rating > 2026] excluded heading
+     T31 rows=  59 [Government approval rating > 2025] excluded heading
+     T32 rows=   5 [Government approval rating > 2024] excluded heading
+     T33 rows=   5 [Giorgia Meloni approval rating > 2026] excluded heading
+     T40 rows=   5 [Preferred Prime Minister > Meloni vs. Schlein] excluded heading
+     T47 rows=  56 [Centre-left coalition primaries > Leadership election] excluded heading
+     T48 rows=  30 [Centre-left coalition primaries > Leadership election] excluded heading
+     T49 rows=  17 [Centre-left coalition primaries > Under Schlein vs. Conte leadership] excluded heading
+     T52 rows=   5 [Centre-left coalition primaries > How to choose the candidate for Prim] excluded heading
+     T54 rows=  10 [Centre-left coalition primaries > How to choose the candidate for Prim] excluded heading
+     T55 rows=   5 [Hypothetical polls > Polling by age > Polling among 18–24-year-olds] excluded heading
+     T69 rows=   5 [Hypothetical polls > Polling by regions] only 0 party columns
+     T70 rows=  20 [Hypothetical polls > Polling by regions] only 0 party columns
+     T76 rows=   5 [Hypothetical polls > Polling by football team supported] excluded heading
+     T77 rows=   5 [Hypothetical polls > Polling by football team supported] excluded heading
+     T78 rows=   5 [Hypothetical polls > Polling for coalitions > CSX vs. CDX vs. FN vs. C] only 0 party columns
+     T84 rows=   9 [Hypothetical polls > Polling for coalitions > CSX vs. CDX (with ScN-PL] only 0 party columns
+     T87 rows=   7 [Hypothetical polls > Polling for coalitions > CSX (Schlein leader) vs.] only 0 party columns
+     T88 rows=   6 [Hypothetical polls > Polling for coalitions > CSX (Conte leader) vs. C] only 0 party columns
+     T96 rows=  11 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
+     T97 rows=   5 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
+     T98 rows=  25 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
+     T100 rows=  14 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
+     polls kept: 1196  | start result: yes
+[IT] Opinion polling for the next Italian general election  (rev 1391141762)  window 2022-09-25 .. open
+     T00 rows=  23 [Pollsters > Rankings > Doppia Cifra] no date column
+     T01 rows=  15 [Pollsters > Rankings > Polling Forecast] no date column
+     T02 rows=  20 [Pollsters > Rankings > PolitPro] no date column
+     T03 rows=  26 [Pollsters > House effects] not similar to main table (overlap 0.60, same section False)
+     T04 rows=  11 [Polling aggregations > Party vote aggregations] no pollster/sample column
+     T05 rows=   7 [Polling aggregations > Party seats aggregations > Chamber of Deputies] no pollster/sample column
+     T06 rows=   5 [Polling aggregations > Party seats aggregations > Senate of the Republ] no pollster/sample column
+   + T11 rows=  70 [Party vote > 2026] selected
+   + T12 rows= 218 [Party vote > 2026] selected
+   + T13 rows= 220 [Party vote > 2025] selected
+   + T14 rows= 114 [Party vote > 2024] selected
+   + T15 rows=  54 [Party vote > 2024] selected
+   + T16 rows=  84 [Party vote > 2024] selected
+   + T17 rows= 395 [Party vote > 2023] selected
+   + T18 rows=  84 [Party vote > 2022] selected
+     T19 rows=  30 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
+     T20 rows=  15 [Seat projections > Seat projections with the Stabilicum electoral law ] excluded heading
+     T27 rows=   7 [Seat projections > Seat projections with the Rosatellum electoral law ] excluded heading
+     T30 rows=  91 [Government approval rating > 2026] excluded heading
+     T31 rows=  59 [Government approval rating > 2025] excluded heading
+     T32 rows=   5 [Government approval rating > 2024] excluded heading
+     T33 rows=   5 [Giorgia Meloni approval rating > 2026] excluded heading
+     T40 rows=   5 [Preferred Prime Minister > Meloni vs. Schlein] excluded heading
+     T47 rows=  56 [Centre-left coalition primaries > Leadership election] excluded heading
+     T48 rows=  30 [Centre-left coalition primaries > Leadership election] excluded heading
+     T49 rows=  17 [Centre-left coalition primaries > Under Schlein vs. Conte leadership] excluded heading
+     T52 rows=   5 [Centre-left coalition primaries > How to choose the candidate for Prim] excluded heading
+     T54 rows=  10 [Centre-left coalition primaries > How to choose the candidate for Prim] excluded heading
+     T55 rows=   5 [Hypothetical polls > Polling by age > Polling among 18–24-year-olds] excluded heading
+     T69 rows=   5 [Hypothetical polls > Polling by regions] only 0 party columns
+     T70 rows=  20 [Hypothetical polls > Polling by regions] only 0 party columns
+     T76 rows=   5 [Hypothetical polls > Polling by football team supported] excluded heading
+     T77 rows=   5 [Hypothetical polls > Polling by football team supported] excluded heading
+     T78 rows=   5 [Hypothetical polls > Polling for coalitions > CSX vs. CDX vs. FN vs. C] only 0 party columns
+     T84 rows=   9 [Hypothetical polls > Polling for coalitions > CSX vs. CDX (with ScN-PL] only 0 party columns
+     T87 rows=   7 [Hypothetical polls > Polling for coalitions > CSX (Schlein leader) vs.] only 0 party columns
+     T88 rows=   6 [Hypothetical polls > Polling for coalitions > CSX (Conte leader) vs. C] only 0 party columns
+     T96 rows=  11 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
+     T97 rows=   5 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
+     T98 rows=  25 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
+     T100 rows=  14 [Hypothetical polls > Polling for coalitions > Who should be part of th] excluded heading
+     polls kept: 1196  | start result: yes
 [IT] Opinion polling for the 2022 Italian general election  (rev 1382690771)  window 2018-03-04 .. 2022-09-25
      T00 rows=   5 [Polling aggregation] no date column
      T01 rows=   6 [Polling aggregation] no date column
@@ -1253,7 +1263,7 @@
      polls kept: 0  | start result: MISSING | end result: MISSING
      joint lists: Together (Italy) + Popular Civic List x1 -> None; More Europe + Together (Italy) + Popular Civic List x4 -> None; Article One (political party) + Progressive Camp x1 -> None
      joint lists: Italian Left + Green Europe x35 -> None; Article One (political party) + Italian Left x50 -> None
-[IT] history: 6 cycles, 5130 polls, 40 series, 12 government periods (7 matched to a series)
+[IT] history: 6 cycles, 5132 polls, 40 series, 12 government periods (7 matched to a series)
 [MT] Opinion polling for the 2026 Maltese general election  (rev 1362550523)  window 2022-03-26 .. 2026-05-30
    + T00 rows=  31 [Party polling > Expressing a Preference] selected
      T01 rows=  14 [Party polling > Complete Data] 
@@ -1449,12 +1459,12 @@
 [PL] history: unmapped party keys (top): [('Agreement (political party)', 210), ('United Poland', 175), ('Nonpartisan Local Government Activists', 69), ('AGROunia', 66), ('Poland Comes First', 55), ('Polish Coalition + Poland 2050', 53), ('Poland Together', 50), ('There is One Poland', 39), ('Solidarity (Polish trade union)', 36), ('AGROunia + Agreement (political party)', 36), ('Bezpartyjni Samorządowcy', 25), ('National Party of Retirees and Pensioners', 23), ('Centre Agreement', 17), ("Solidarity Citizens' Committee", 17), ('Liberal Democratic Congress', 17), ('Party X', 17), ('Movement for the Republic', 16), ("Peasants' Agreement", 16), ('Real Politics Union', 13), ('Nonpartisan local government activists', 13), ('Christian National Union', 11), ('Christian-Peasant Party', 9), ('Party of Christian Democrats', 9), ('Christian National Union + Christian-Peasant Party + Party of Christian Democrats + Conservative Party (Poland)', 6), ('Conservative Party (Poland)', 6)]
      [PL] government parties not matched to a series: ['Bielecki (Liberal Democratic Congress)']
 [PL] history: 10 cycles, 2782 polls, 22 series, 18 government periods (16 matched to a series)
-[CZ] Next Czech parliamentary election  (rev 1390454267)  window 2025-10-04 .. open
+[CZ] Next Czech parliamentary election  (rev 1391007865)  window 2025-10-04 .. open
      T00 rows=   9 [Background > 2025 election] no date column
    + T01 rows=  31 [Opinion polls > Party polls] selected
      T02 rows=   6 [Opinion polls > Coalition polls] excluded heading (weak, deepest)
      polls kept: 30  | start result: yes
-[CZ] Next Czech parliamentary election  (rev 1390454267)  window 2025-10-04 .. open
+[CZ] Next Czech parliamentary election  (rev 1391007865)  window 2025-10-04 .. open
      T00 rows=   9 [Background > 2025 election] no date column
    + T01 rows=  31 [Opinion polls > Party polls] selected
      T02 rows=   6 [Opinion polls > Coalition polls] excluded heading (weak, deepest)
@@ -1998,10 +2008,10 @@
      joint lists: Party of Freedom and Justice + Movement of Free Citizens (Se x1 -> None; Do not let Belgrade drown + Together (Serbia) x1 -> None
      joint lists: Party of Freedom and Justice + Serbia Centre + People's Move x1 -> None; Serbia Must Not Stop + Socialist Party of Serbia x1 -> None; Party of Freedom and Justice + Serbia Centre x3 -> None; Green–Left Front + Democratic Party (Serbia) x2 -> None; New Democratic Party of Serbia + POKS + We – Power of the Pe x1 -> None
 [RS] history: 6 cycles, 176 polls, 28 series, 9 government periods (9 matched to a series)
-[ME] Next Montenegrin parliamentary election  (rev 1386678337)  window 2023-06-11 .. open
+[ME] Next Montenegrin parliamentary election  (rev 1391145296)  window 2023-06-11 .. open
    + T00 rows=  31 [Opinion polls] selected
      polls kept: 27  | start result: yes
-[ME] Next Montenegrin parliamentary election  (rev 1386678337)  window 2023-06-11 .. open
+[ME] Next Montenegrin parliamentary election  (rev 1391145296)  window 2023-06-11 .. open
    + T00 rows=  31 [Opinion polls] selected
      polls kept: 27  | start result: yes
 [ME] 2023 Montenegrin parliamentary election  (rev 1386674112)  window 2020-08-30 .. 2023-06-11
