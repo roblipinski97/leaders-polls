@@ -1,17 +1,17 @@
-[GB] Opinion polling for the next United Kingdom general election  (rev 1390940418)  window 2024-07-04 .. open
-   + T00 rows= 309 [National poll results > 2026] selected
+[GB] Opinion polling for the next United Kingdom general election  (rev 1391311144)  window 2024-07-04 .. open
+   + T00 rows= 311 [National poll results > 2026] selected
    + T01 rows= 290 [National poll results > 2025] selected
    + T02 rows=  54 [National poll results > 2024] selected
      T03 rows=  15 [Sub-national poll results > Wales] excluded heading
      T06 rows=   9 [Sub-national poll results > England > London] excluded heading
-     polls kept: 639  | start result: yes
-[GB] Opinion polling for the next United Kingdom general election  (rev 1390940418)  window 2024-07-04 .. open
-   + T00 rows= 309 [National poll results > 2026] selected
+     polls kept: 641  | start result: yes
+[GB] Opinion polling for the next United Kingdom general election  (rev 1391311144)  window 2024-07-04 .. open
+   + T00 rows= 311 [National poll results > 2026] selected
    + T01 rows= 290 [National poll results > 2025] selected
    + T02 rows=  54 [National poll results > 2024] selected
      T03 rows=  15 [Sub-national poll results > Wales] excluded heading
      T06 rows=   9 [Sub-national poll results > England > London] excluded heading
-     polls kept: 639  | start result: yes
+     polls kept: 641  | start result: yes
 [GB] Opinion polling for the 2024 United Kingdom general election  (rev 1389201805)  window 2019-12-12 .. 2024-07-04
    + T00 rows= 329 [National poll results > 2024] selected
    + T01 rows= 403 [National poll results > 2023] selected
@@ -120,7 +120,7 @@
      joint lists: United Kingdom Independence Party + Green parties in the Uni x30 -> None
      joint lists: Scottish National Party + Green Parties in the United Kingdo x1 -> None
      joint lists: Scottish National Party + UK Independence Party + Green part x14 -> None; Scottish National Party + Plaid Cymru x70 -> Scottish National Party
-[GB] history: 9 cycles, 6312 polls, 11 series, 10 government periods (10 matched to a series)
+[GB] history: 9 cycles, 6314 polls, 11 series, 10 government periods (10 matched to a series)
 [IE] Next Irish general election  (rev 1389812634)  window 2024-11-29 .. open
    + T01 rows=  48 [Opinion polls > Polls] selected
      polls kept: 47  | start result: yes
@@ -301,7 +301,7 @@
      T02 rows=  15 [Results] no date column
      polls kept: 0  | start result: MISSING | end result: MISSING
 [LU] history: 2 cycles, 14 polls, 8 series, 3 government periods (3 matched to a series)
-[DE] Opinion polling for the next German federal election  (rev 1391099729)  window 2025-02-23 .. open
+[DE] Opinion polling for the next German federal election  (rev 1391187822)  window 2025-02-23 .. open
    + T00 rows= 237 [Poll results > 2026] selected
    + T01 rows= 206 [Poll results > 2025] selected
      T02 rows=  88 [Poll results > CDU and CSU] excluded heading
@@ -314,7 +314,7 @@
      T17 rows=  22 [Constituency projections > By probability] excluded heading
      T18 rows=  22 [Constituency projections > Second place] excluded heading
      polls kept: 441  | start result: yes
-[DE] Opinion polling for the next German federal election  (rev 1391099729)  window 2025-02-23 .. open
+[DE] Opinion polling for the next German federal election  (rev 1391187822)  window 2025-02-23 .. open
    + T00 rows= 237 [Poll results > 2026] selected
    + T01 rows= 206 [Poll results > 2025] selected
      T02 rows=  88 [Poll results > CDU and CSU] excluded heading
@@ -837,7 +837,7 @@
      polls kept: 23  | start result: yes | end result: yes
      [EE] government parties not matched to a series: ['Siimann (Estonian Coalition Party)']
 [EE] history: 6 cycles, 745 polls, 11 series, 10 government periods (9 matched to a series)
-[LV] 2026 Latvian parliamentary election  (rev 1389932732)  window 2022-10-01 .. 2026-10-03
+[LV] 2026 Latvian parliamentary election  (rev 1391321258)  window 2022-10-01 .. 2026-10-03
      T00 rows=   6 [Electoral system > Seat redistribution] no date column
      T01 rows=  14 [Parties > Overview] no date column
      T02 rows=  14 [Parties > Party candidates] no pollster/sample column
@@ -850,8 +850,8 @@
      T09 rows=   6 [Results > By constituency] no date column
      T10 rows=   6 [Results > Seat distribution] no date column
      polls kept: 40  | start result: yes | end result: MISSING
-     joint lists: The Progressives (Latvia) + Movement For! x5 -> The Progressives (Latvia)
-[LV] 2026 Latvian parliamentary election  (rev 1389932732)  window 2022-10-01 .. 2026-10-03
+     joint lists: The Progressives (Latvia) + Movement For! x5 -> The Progressives (Latvia); Latvian Russian Union + Sovereign Power (Latvia) x5 -> Sovereign Power (Latvia)
+[LV] 2026 Latvian parliamentary election  (rev 1391321258)  window 2022-10-01 .. 2026-10-03
      T00 rows=   6 [Electoral system > Seat redistribution] no date column
      T01 rows=  14 [Parties > Overview] no date column
      T02 rows=  14 [Parties > Party candidates] no pollster/sample column
@@ -896,7 +896,7 @@
      T00 rows=  27 [Results] no date column
      T01 rows= 101 [Results > List of elected Deputies] no date column
      polls kept: 0  | start result: MISSING | end result: MISSING
-     joint lists: The Progressives (Latvia) + Movement For! x5 -> The Progressives (Latvia)
+     joint lists: The Progressives (Latvia) + Movement For! x5 -> The Progressives (Latvia); Latvian Russian Union + Sovereign Power (Latvia) x5 -> Sovereign Power (Latvia)
 [LV] history: 2 cycles, 132 polls, 22 series, 5 government periods (5 matched to a series)
 [LT] 2028 Lithuanian parliamentary election  (rev 1390455959)  window 2024-10-13 .. open
      T00 rows=  10 [Political parties] no date column
@@ -1347,7 +1347,7 @@
      T01 rows=  32 [Results] no date column
      polls kept: 29  | start result: yes | end result: yes
 [GR] history: 12 cycles, 1950 polls, 31 series, 10 government periods (7 matched to a series)
-[PL] Opinion polling for the next Polish parliamentary election  (rev 1390919750)  window 2023-10-15 .. open
+[PL] Opinion polling for the next Polish parliamentary election  (rev 1391337387)  window 2023-10-15 .. open
    + T02 rows= 139 [Poll results > 2026] selected
    + T03 rows= 141 [Poll results > 2025] selected
    + T04 rows= 108 [Poll results > 2024] selected
@@ -1363,7 +1363,7 @@
      T15 rows=  15 [Leadership polling > Law and Justice prime ministerial candidate prefe] excluded heading
      T16 rows=   6 [Leadership polling > Right-wing prime ministerial candidate preference] excluded heading
      polls kept: 378  | start result: yes
-[PL] Opinion polling for the next Polish parliamentary election  (rev 1390919750)  window 2023-10-15 .. open
+[PL] Opinion polling for the next Polish parliamentary election  (rev 1391337387)  window 2023-10-15 .. open
    + T02 rows= 139 [Poll results > 2026] selected
    + T03 rows= 141 [Poll results > 2025] selected
    + T04 rows= 108 [Poll results > 2024] selected
@@ -1513,14 +1513,14 @@
      joint lists: Christian and Democratic Union – Czechoslovak People's Party x2 -> None
      joint lists: Tricolour + Svobodní x1 -> None
 [CZ] history: 7 cycles, 744 polls, 27 series, 15 government periods (12 matched to a series)
-[SK] Opinion polling for the next Slovak parliamentary election  (rev 1390478645)  window 2023-09-30 .. open
+[SK] Opinion polling for the next Slovak parliamentary election  (rev 1391204797)  window 2023-09-30 .. open
    + T00 rows= 129 [Electoral polling > Voting intention estimates] selected
      T01 rows=   6 [Electoral polling > Voting intention estimates > Scenario Polls] excluded heading
      T02 rows=   6 [Electoral polling > Voting intention estimates > Scenario Polls] excluded heading
      T03 rows= 117 [Seat projections] excluded heading
      polls kept: 126  | start result: yes
      joint lists: Slovakia (political party) + For the People (Slovakia) x6 -> None
-[SK] Opinion polling for the next Slovak parliamentary election  (rev 1390478645)  window 2023-09-30 .. open
+[SK] Opinion polling for the next Slovak parliamentary election  (rev 1391204797)  window 2023-09-30 .. open
    + T00 rows= 129 [Electoral polling > Voting intention estimates] selected
      T01 rows=   6 [Electoral polling > Voting intention estimates > Scenario Polls] excluded heading
      T02 rows=   6 [Electoral polling > Voting intention estimates > Scenario Polls] excluded heading
@@ -2008,10 +2008,10 @@
      joint lists: Party of Freedom and Justice + Movement of Free Citizens (Se x1 -> None; Do not let Belgrade drown + Together (Serbia) x1 -> None
      joint lists: Party of Freedom and Justice + Serbia Centre + People's Move x1 -> None; Serbia Must Not Stop + Socialist Party of Serbia x1 -> None; Party of Freedom and Justice + Serbia Centre x3 -> None; Green–Left Front + Democratic Party (Serbia) x2 -> None; New Democratic Party of Serbia + POKS + We – Power of the Pe x1 -> None
 [RS] history: 6 cycles, 176 polls, 28 series, 9 government periods (9 matched to a series)
-[ME] Next Montenegrin parliamentary election  (rev 1391145296)  window 2023-06-11 .. open
+[ME] Next Montenegrin parliamentary election  (rev 1391181790)  window 2023-06-11 .. open
    + T00 rows=  31 [Opinion polls] selected
      polls kept: 27  | start result: yes
-[ME] Next Montenegrin parliamentary election  (rev 1391145296)  window 2023-06-11 .. open
+[ME] Next Montenegrin parliamentary election  (rev 1391181790)  window 2023-06-11 .. open
    + T00 rows=  31 [Opinion polls] selected
      polls kept: 27  | start result: yes
 [ME] 2023 Montenegrin parliamentary election  (rev 1386674112)  window 2020-08-30 .. 2023-06-11
