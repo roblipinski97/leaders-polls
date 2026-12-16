@@ -4520,6 +4520,14 @@ GB,2024–,Opinion polling for the next United Kingdom general election,YouGov,T
 GB,2024–,Opinion polling for the next United Kingdom general election,YouGov,The Times/Sky News,GB,2026-12-13,2026-12-14,2262,Scottish National Party,3.0,3.0,
 GB,2024–,Opinion polling for the next United Kingdom general election,YouGov,The Times/Sky News,GB,2026-12-13,2026-12-14,2262,Plaid Cymru,1.0,1.0,
 GB,2024–,Opinion polling for the next United Kingdom general election,YouGov,The Times/Sky News,GB,2026-12-13,2026-12-14,2262,Restore Britain,3.0,3.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-11,2026-12-15,2303,Labour Party (UK),26.0,26.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-11,2026-12-15,2303,Conservative Party (UK),26.0,26.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-11,2026-12-15,2303,Reform UK,19.0,19.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-11,2026-12-15,2303,Liberal Democrats (UK),9.0,9.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-11,2026-12-15,2303,Green parties in the United Kingdom,8.0,8.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-11,2026-12-15,2303,Scottish National Party,3.0,3.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-11,2026-12-15,2303,Plaid Cymru,1.0,1.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-11,2026-12-15,2303,Restore Britain,6.0,6.0,
 IE,2024–,Next Irish general election,Ireland Thinks,Sunday Independent,,2025-01-11,2025-01-11,1206,Fianna Fáil,23.8,23.8,
 IE,2024–,Next Irish general election,Ireland Thinks,Sunday Independent,,2025-01-11,2025-01-11,1206,Fine Gael,22.3,22.3,
 IE,2024–,Next Irish general election,Ireland Thinks,Sunday Independent,,2025-01-11,2025-01-11,1206,Sinn Féin,19.3,19.3,
@@ -10629,6 +10637,33 @@ NO,2025–,2029 Norwegian parliamentary election,Norfakta,,,2026-12-01,2026-12-0
 NO,2025–,2029 Norwegian parliamentary election,Norfakta,,,2026-12-01,2026-12-02,1003,Christian Democratic Party (Norway),2.8,2.8,
 NO,2025–,2029 Norwegian parliamentary election,Norfakta,,,2026-12-01,2026-12-02,1003,Conservative Party (Norway),13.8,13.8,
 NO,2025–,2029 Norwegian parliamentary election,Norfakta,,,2026-12-01,2026-12-02,1003,Progress Party (Norway),32.9,32.9,
+NO,2025–,2029 Norwegian parliamentary election,Opinion,,,2026-11-30,2026-12-06,1000,Red Party (Norway),9.1,9.1,
+NO,2025–,2029 Norwegian parliamentary election,Opinion,,,2026-11-30,2026-12-06,1000,Socialist Left Party (Norway),4.5,4.5,
+NO,2025–,2029 Norwegian parliamentary election,Opinion,,,2026-11-30,2026-12-06,1000,Green Party (Norway),5.1,5.1,
+NO,2025–,2029 Norwegian parliamentary election,Opinion,,,2026-11-30,2026-12-06,1000,Labour Party (Norway),21.5,21.5,
+NO,2025–,2029 Norwegian parliamentary election,Opinion,,,2026-11-30,2026-12-06,1000,Centre Party (Norway),5.5,5.5,
+NO,2025–,2029 Norwegian parliamentary election,Opinion,,,2026-11-30,2026-12-06,1000,Liberal Party (Norway),3.2,3.2,
+NO,2025–,2029 Norwegian parliamentary election,Opinion,,,2026-11-30,2026-12-06,1000,Christian Democratic Party (Norway),3.2,3.2,
+NO,2025–,2029 Norwegian parliamentary election,Opinion,,,2026-11-30,2026-12-06,1000,Conservative Party (Norway),14.0,14.0,
+NO,2025–,2029 Norwegian parliamentary election,Opinion,,,2026-11-30,2026-12-06,1000,Progress Party (Norway),30.4,30.4,
+NO,2025–,2029 Norwegian parliamentary election,Respons Analyse,,,2026-12-02,2026-12-07,1001,Red Party (Norway),7.7,7.7,
+NO,2025–,2029 Norwegian parliamentary election,Respons Analyse,,,2026-12-02,2026-12-07,1001,Socialist Left Party (Norway),6.1,6.1,
+NO,2025–,2029 Norwegian parliamentary election,Respons Analyse,,,2026-12-02,2026-12-07,1001,Green Party (Norway),4.5,4.5,
+NO,2025–,2029 Norwegian parliamentary election,Respons Analyse,,,2026-12-02,2026-12-07,1001,Labour Party (Norway),21.8,21.8,
+NO,2025–,2029 Norwegian parliamentary election,Respons Analyse,,,2026-12-02,2026-12-07,1001,Centre Party (Norway),5.3,5.3,
+NO,2025–,2029 Norwegian parliamentary election,Respons Analyse,,,2026-12-02,2026-12-07,1001,Liberal Party (Norway),3.0,3.0,
+NO,2025–,2029 Norwegian parliamentary election,Respons Analyse,,,2026-12-02,2026-12-07,1001,Christian Democratic Party (Norway),3.3,3.3,
+NO,2025–,2029 Norwegian parliamentary election,Respons Analyse,,,2026-12-02,2026-12-07,1001,Conservative Party (Norway),15.0,15.0,
+NO,2025–,2029 Norwegian parliamentary election,Respons Analyse,,,2026-12-02,2026-12-07,1001,Progress Party (Norway),31.9,31.9,
+NO,2025–,2029 Norwegian parliamentary election,Norstat,,,2026-12-15,2026-12-15,1000,Red Party (Norway),7.2,7.2,
+NO,2025–,2029 Norwegian parliamentary election,Norstat,,,2026-12-15,2026-12-15,1000,Socialist Left Party (Norway),6.1,6.1,
+NO,2025–,2029 Norwegian parliamentary election,Norstat,,,2026-12-15,2026-12-15,1000,Green Party (Norway),4.9,4.9,
+NO,2025–,2029 Norwegian parliamentary election,Norstat,,,2026-12-15,2026-12-15,1000,Labour Party (Norway),19.7,19.7,
+NO,2025–,2029 Norwegian parliamentary election,Norstat,,,2026-12-15,2026-12-15,1000,Centre Party (Norway),5.7,5.7,
+NO,2025–,2029 Norwegian parliamentary election,Norstat,,,2026-12-15,2026-12-15,1000,Liberal Party (Norway),2.3,2.3,
+NO,2025–,2029 Norwegian parliamentary election,Norstat,,,2026-12-15,2026-12-15,1000,Christian Democratic Party (Norway),4.0,4.0,
+NO,2025–,2029 Norwegian parliamentary election,Norstat,,,2026-12-15,2026-12-15,1000,Conservative Party (Norway),12.1,12.1,
+NO,2025–,2029 Norwegian parliamentary election,Norstat,,,2026-12-15,2026-12-15,1000,Progress Party (Norway),35.1,35.1,
 FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Taloustutkimus,,,2023-04-03,2023-05-02,2594,National Coalition Party,21.6,21.6,
 FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Taloustutkimus,,,2023-04-03,2023-05-02,2594,Finns Party,20.6,20.6,
 FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Taloustutkimus,,,2023-04-03,2023-05-02,2594,Social Democratic Party of Finland,19.9,19.9,
@@ -11385,6 +11420,15 @@ FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Taloustut
 FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Taloustutkimus,,,2026-11-04,2026-12-01,2254,Swedish People's Party of Finland,3.9,3.9,
 FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Taloustutkimus,,,2026-11-04,2026-12-01,2254,Christian Democrats (Finland),3.1,3.1,
 FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Taloustutkimus,,,2026-11-04,2026-12-01,2254,Movement Now,2.2,2.2,
+FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Verian,,,2026-11-16,2026-12-12,3345,National Coalition Party,15.5,15.5,
+FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Verian,,,2026-11-16,2026-12-12,3345,Finns Party,15.8,15.8,
+FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Verian,,,2026-11-16,2026-12-12,3345,Social Democratic Party of Finland,22.6,22.6,
+FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Verian,,,2026-11-16,2026-12-12,3345,Centre Party (Finland),14.1,14.1,
+FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Verian,,,2026-11-16,2026-12-12,3345,Left Alliance (Finland),12.1,12.1,
+FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Verian,,,2026-11-16,2026-12-12,3345,Green League,8.7,8.7,
+FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Verian,,,2026-11-16,2026-12-12,3345,Swedish People's Party of Finland,4.0,4.0,
+FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Verian,,,2026-11-16,2026-12-12,3345,Christian Democrats (Finland),2.6,2.6,
+FI,2023–,Opinion polling for the 2027 Finnish parliamentary election,Verian,,,2026-11-16,2026-12-12,3345,Movement Now,2.6,2.6,
 IS,2024–,Next Icelandic parliamentary election,Maskína,,,2024-12-05,2024-12-19,2803,Social Democratic Alliance,23.1,23.1,
 IS,2024–,Next Icelandic parliamentary election,Maskína,,,2024-12-05,2024-12-19,2803,Viðreisn,16.5,16.5,
 IS,2024–,Next Icelandic parliamentary election,Maskína,,,2024-12-05,2024-12-19,2803,People's Party (Iceland),10.6,10.6,
@@ -33571,6 +33615,15 @@ IT,2022–,Opinion polling for the next Italian general election,Termometro Poli
 IT,2022–,Opinion polling for the next Italian general election,Termometro Politico,,,2026-12-09,2026-12-11,4300,More Europe,1.4,1.4,
 IT,2022–,Opinion polling for the next Italian general election,Termometro Politico,,,2026-12-09,2026-12-11,4300,Us Moderates,1.1,1.1,
 IT,2022–,Opinion polling for the next Italian general election,Termometro Politico,,,2026-12-09,2026-12-11,4300,National Future,5.6,5.6,
+IT,2022–,Opinion polling for the next Italian general election,Quorum,,,2026-12-11,2026-12-14,808,Brothers of Italy,27.9,27.9,
+IT,2022–,Opinion polling for the next Italian general election,Quorum,,,2026-12-11,2026-12-14,808,Democratic Party (Italy),20.8,20.8,
+IT,2022–,Opinion polling for the next Italian general election,Quorum,,,2026-12-11,2026-12-14,808,Five Star Movement,12.9,12.9,
+IT,2022–,Opinion polling for the next Italian general election,Quorum,,,2026-12-11,2026-12-14,808,Lega (political party),5.5,5.5,
+IT,2022–,Opinion polling for the next Italian general election,Quorum,,,2026-12-11,2026-12-14,808,Forza Italia (2013),6.7,6.7,
+IT,2022–,Opinion polling for the next Italian general election,Quorum,,,2026-12-11,2026-12-14,808,Action (Italian political party),3.2,3.2,
+IT,2022–,Opinion polling for the next Italian general election,Quorum,,,2026-12-11,2026-12-14,808,Italia Viva,2.7,2.7,
+IT,2022–,Opinion polling for the next Italian general election,Quorum,,,2026-12-11,2026-12-14,808,Greens and Left Alliance,6.8,6.8,
+IT,2022–,Opinion polling for the next Italian general election,Quorum,,,2026-12-11,2026-12-14,808,National Future,5.5,5.5,
 IT,2022–,Opinion polling for the next Italian general election,SWG,,,2026-12-09,2026-12-14,1200,Brothers of Italy,28.2,28.2,
 IT,2022–,Opinion polling for the next Italian general election,SWG,,,2026-12-09,2026-12-14,1200,Democratic Party (Italy),19.8,19.8,
 IT,2022–,Opinion polling for the next Italian general election,SWG,,,2026-12-09,2026-12-14,1200,Five Star Movement,13.4,13.4,
@@ -33583,6 +33636,15 @@ IT,2022–,Opinion polling for the next Italian general election,SWG,,,2026-12-0
 IT,2022–,Opinion polling for the next Italian general election,SWG,,,2026-12-09,2026-12-14,1200,Us Moderates,1.3,1.3,
 IT,2022–,Opinion polling for the next Italian general election,SWG,,,2026-12-09,2026-12-14,1200,South calls North,1.0,1.0,
 IT,2022–,Opinion polling for the next Italian general election,SWG,,,2026-12-09,2026-12-14,1200,National Future,6.1,6.1,
+IT,2022–,Opinion polling for the next Italian general election,Ixè,,,2026-12-16,2026-12-16,1000,Brothers of Italy,27.1,27.1,
+IT,2022–,Opinion polling for the next Italian general election,Ixè,,,2026-12-16,2026-12-16,1000,Democratic Party (Italy),20.8,20.8,
+IT,2022–,Opinion polling for the next Italian general election,Ixè,,,2026-12-16,2026-12-16,1000,Five Star Movement,12.9,12.9,
+IT,2022–,Opinion polling for the next Italian general election,Ixè,,,2026-12-16,2026-12-16,1000,Lega (political party),5.0,5.0,
+IT,2022–,Opinion polling for the next Italian general election,Ixè,,,2026-12-16,2026-12-16,1000,Forza Italia (2013),7.4,7.4,
+IT,2022–,Opinion polling for the next Italian general election,Ixè,,,2026-12-16,2026-12-16,1000,Action (Italian political party),2.3,2.3,
+IT,2022–,Opinion polling for the next Italian general election,Ixè,,,2026-12-16,2026-12-16,1000,Italia Viva,2.1,2.1,
+IT,2022–,Opinion polling for the next Italian general election,Ixè,,,2026-12-16,2026-12-16,1000,Greens and Left Alliance,6.8,6.8,
+IT,2022–,Opinion polling for the next Italian general election,Ixè,,,2026-12-16,2026-12-16,1000,National Future,8.2,8.2,
 MT,2022–,Opinion polling for the 2026 Maltese general election,Esprimi/Times of Malta,,,2023-03-09,2023-03-16,600,Labour Party (Malta),51.6,51.6,27.4
 MT,2022–,Opinion polling for the 2026 Maltese general election,Esprimi/Times of Malta,,,2023-03-09,2023-03-16,600,Nationalist Party (Malta),42.9,42.9,27.4
 MT,2022–,Opinion polling for the 2026 Maltese general election,Esprimi/Times of Malta,,,2023-03-09,2023-03-16,600,AD+PD,5.5,5.5,27.4
@@ -42293,6 +42355,9 @@ HU,2026–,Opinion polling for the 2030 Hungarian parliamentary election,Nézőp
 HU,2026–,Opinion polling for the 2030 Hungarian parliamentary election,Republikon,,,2026-11-19,2026-11-24,1000,TISZA,67.0,67.0,
 HU,2026–,Opinion polling for the 2030 Hungarian parliamentary election,Republikon,,,2026-11-19,2026-11-24,1000,Fidesz–KDNP,23.0,23.0,
 HU,2026–,Opinion polling for the 2030 Hungarian parliamentary election,Republikon,,,2026-11-19,2026-11-24,1000,Our Homeland Movement,7.0,7.0,
+HU,2026–,Opinion polling for the 2030 Hungarian parliamentary election,Medián,,,2026-12-01,2026-12-07,1000,TISZA,68.0,68.0,
+HU,2026–,Opinion polling for the 2030 Hungarian parliamentary election,Medián,,,2026-12-01,2026-12-07,1000,Fidesz–KDNP,19.0,19.0,
+HU,2026–,Opinion polling for the 2030 Hungarian parliamentary election,Medián,,,2026-12-01,2026-12-07,1000,Our Homeland Movement,11.0,11.0,
 HU,2026–,Opinion polling for the 2030 Hungarian parliamentary election,Závecz Research,,,2026-12-04,2026-12-11,1000,TISZA,71.0,71.0,
 HU,2026–,Opinion polling for the 2030 Hungarian parliamentary election,Závecz Research,,,2026-12-04,2026-12-11,1000,Fidesz–KDNP,18.0,18.0,
 HU,2026–,Opinion polling for the 2030 Hungarian parliamentary election,Závecz Research,,,2026-12-04,2026-12-11,1000,Our Homeland Movement,9.0,9.0,
@@ -44012,16 +44077,16 @@ ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2023-12-12,2023-12-27
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2023-12-12,2023-12-27,,Socialist People's Party of Montenegro,3.0,3.0,
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2023-12-12,2023-12-27,,Albanian Alternative,2.8,2.8,
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2023-12-12,2023-12-27,,ZBCG,16.6,16.6,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Europe Now,19.2,19.2,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Democratic Party of Socialists of Montenegro,24.3,24.3,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Social Democrats of Montenegro,1.9,1.9,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Social Democratic Party of Montenegro,2.4,2.4,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Democratic Montenegro,7.6,7.6,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,United Reform Action,3.5,3.5,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Bosniak Party,5.0,5.0,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Socialist People's Party of Montenegro,2.6,2.6,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Albanian Alternative,2.5,2.5,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,ZBCG,15.9,15.9,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Europe Now,19.2,19.713,2.6
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Democratic Party of Socialists of Montenegro,24.3,24.949,2.6
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Social Democrats of Montenegro,1.9,1.951,2.6
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Social Democratic Party of Montenegro,2.4,2.464,2.6
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Democratic Montenegro,7.6,7.803,2.6
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,United Reform Action,3.5,3.593,2.6
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Bosniak Party,5.0,5.133,2.6
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Socialist People's Party of Montenegro,2.6,2.669,2.6
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,Albanian Alternative,2.5,2.567,2.6
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-03-11,2024-03-15,,ZBCG,15.9,16.324,2.6
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2024-03-05,2024-03-19,,Europe Now,26.3,26.3,
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2024-03-05,2024-03-19,,Democratic Party of Socialists of Montenegro,26.0,26.0,
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2024-03-05,2024-03-19,,Social Democrats of Montenegro,2.2,2.2,
@@ -44032,15 +44097,15 @@ ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2024-03-05,2024-03-19
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2024-03-05,2024-03-19,,Socialist People's Party of Montenegro,2.2,2.2,
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2024-03-05,2024-03-19,,Albanian Alternative,1.9,1.9,
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2024-03-05,2024-03-19,,ZBCG,15.5,15.5,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,Europe Now,19.7,19.7,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,Democratic Party of Socialists of Montenegro,26.8,26.8,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,Democratic Montenegro,6.8,6.8,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,United Reform Action,3.2,3.2,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,Bosniak Party,4.8,4.8,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,Socialist People's Party of Montenegro,2.45,2.45,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,Albanian Alternative,2.4,2.4,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,ES,3.2,3.2,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,ZBCG,17.4,17.4,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,Europe Now,19.7,19.7,13.25
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,Democratic Party of Socialists of Montenegro,26.8,26.8,13.25
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,Democratic Montenegro,6.8,6.8,13.25
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,United Reform Action,3.2,3.2,13.25
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,Bosniak Party,4.8,4.8,13.25
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,Socialist People's Party of Montenegro,2.45,2.45,13.25
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,Albanian Alternative,2.4,2.4,13.25
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,ES,3.2,3.2,13.25
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-04-24,2024-04-24,,ZBCG,17.4,17.4,13.25
 ME,2023–,Next Montenegrin parliamentary election,Damar,,,2024-05-16,2024-05-23,,Europe Now,22.8,22.8,
 ME,2023–,Next Montenegrin parliamentary election,Damar,,,2024-05-16,2024-05-23,,Democratic Party of Socialists of Montenegro,21.1,21.1,
 ME,2023–,Next Montenegrin parliamentary election,Damar,,,2024-05-16,2024-05-23,,Social Democrats of Montenegro,2.6,2.6,
@@ -44051,24 +44116,24 @@ ME,2023–,Next Montenegrin parliamentary election,Damar,,,2024-05-16,2024-05-23
 ME,2023–,Next Montenegrin parliamentary election,Damar,,,2024-05-16,2024-05-23,,Socialist People's Party of Montenegro,3.7,3.7,
 ME,2023–,Next Montenegrin parliamentary election,Damar,,,2024-05-16,2024-05-23,,Albanian Alternative,2.3,2.3,
 ME,2023–,Next Montenegrin parliamentary election,Damar,,,2024-05-16,2024-05-23,,ZBCG,13.7,13.7,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,Europe Now,17.7,17.7,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,Democratic Party of Socialists of Montenegro,19.8,19.8,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,Democratic Montenegro,10.5,10.5,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,United Reform Action,4.3,4.3,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,Bosniak Party,4.9,4.9,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,Socialist People's Party of Montenegro,2.3,2.3,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,Albanian Alternative,2.8,2.8,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,ES,5.1,5.1,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,ZBCG,17.3,17.3,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-08-01,2024-08-07,,Europe Now,19.3,19.3,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-08-01,2024-08-07,,Democratic Party of Socialists of Montenegro,23.6,23.6,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-08-01,2024-08-07,,Democratic Montenegro,8.8,8.8,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-08-01,2024-08-07,,United Reform Action,2.9,2.9,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-08-01,2024-08-07,,Bosniak Party,5.7,5.7,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-08-01,2024-08-07,,Socialist People's Party of Montenegro,2.7,2.7,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-08-01,2024-08-07,,Albanian Alternative,2.1,2.1,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-08-01,2024-08-07,,ES,3.7,3.7,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-08-01,2024-08-07,,ZBCG,15.8,15.8,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,Europe Now,17.7,18.061,2.0
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,Democratic Party of Socialists of Montenegro,19.8,20.204,2.0
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,Democratic Montenegro,10.5,10.714,2.0
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,United Reform Action,4.3,4.388,2.0
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,Bosniak Party,4.9,5.0,2.0
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,Socialist People's Party of Montenegro,2.3,2.347,2.0
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,Albanian Alternative,2.8,2.857,2.0
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,ES,5.1,5.204,2.0
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-05-22,2024-05-26,,ZBCG,17.3,17.653,2.0
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-07-01,2024-08-07,,Europe Now,19.3,19.3,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-07-01,2024-08-07,,Democratic Party of Socialists of Montenegro,23.6,23.6,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-07-01,2024-08-07,,Democratic Montenegro,8.8,8.8,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-07-01,2024-08-07,,United Reform Action,2.9,2.9,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-07-01,2024-08-07,,Bosniak Party,5.7,5.7,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-07-01,2024-08-07,,Socialist People's Party of Montenegro,2.7,2.7,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-07-01,2024-08-07,,Albanian Alternative,2.1,2.1,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-07-01,2024-08-07,,ES,3.7,3.7,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-07-01,2024-08-07,,ZBCG,15.8,15.8,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-09-30,2024-10-01,,Europe Now,14.2,14.2,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-09-30,2024-10-01,,Democratic Party of Socialists of Montenegro,26.8,26.8,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-09-30,2024-10-01,,Democratic Montenegro,9.7,9.7,
@@ -44087,22 +44152,22 @@ ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-14,2024-10-15
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-14,2024-10-15,,Albanian Alternative,2.0,2.0,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-14,2024-10-15,,ES,2.8,2.8,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-14,2024-10-15,,ZBCG,20.1,20.1,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-11-15,2024-11-15,,Europe Now,19.7,19.7,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-11-15,2024-11-15,,Democratic Party of Socialists of Montenegro,25.4,25.4,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-11-15,2024-11-15,,Democratic Montenegro,8.9,8.9,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-11-15,2024-11-15,,United Reform Action,2.7,2.7,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-11-15,2024-11-15,,Bosniak Party,6.5,6.5,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-11-15,2024-11-15,,Socialist People's Party of Montenegro,1.7,1.7,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-11-15,2024-11-15,,Albanian Alternative,1.9,1.9,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-11-15,2024-11-15,,ES,2.8,2.8,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-11-15,2024-11-15,,ZBCG,19.3,19.3,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-15,2024-11-15,,Europe Now,19.7,19.7,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-15,2024-11-15,,Democratic Party of Socialists of Montenegro,25.4,25.4,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-15,2024-11-15,,Democratic Montenegro,8.9,8.9,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-15,2024-11-15,,United Reform Action,2.7,2.7,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-15,2024-11-15,,Bosniak Party,6.5,6.5,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-15,2024-11-15,,Socialist People's Party of Montenegro,1.7,1.7,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-15,2024-11-15,,Albanian Alternative,1.9,1.9,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-15,2024-11-15,,ES,2.8,2.8,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-10-15,2024-11-15,,ZBCG,19.3,19.3,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-12-23,2024-12-24,,Europe Now,21.3,21.3,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-12-23,2024-12-24,,Democratic Party of Socialists of Montenegro,24.3,24.3,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-12-23,2024-12-24,,Democratic Montenegro,8.1,8.1,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-12-23,2024-12-24,,United Reform Action,3.2,3.2,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-12-23,2024-12-24,,Bosniak Party,6.3,6.3,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-12-23,2024-12-24,,Socialist People's Party of Montenegro,2.1,2.1,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-12-23,2024-12-24,,Albanian Alternative,1.7,1.7,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-12-23,2024-12-24,,Albanian Alternative,1.6,1.6,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-12-23,2024-12-24,,ES,3.3,3.3,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2024-12-23,2024-12-24,,ZBCG,20.9,20.9,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-01-11,,Europe Now,22.5,22.5,
@@ -44111,15 +44176,15 @@ ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-01-11
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-01-11,,United Reform Action,2.3,2.3,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-01-11,,Bosniak Party,7.1,7.1,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-01-11,,Socialist People's Party of Montenegro,1.9,1.9,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-01-11,,Albanian Alternative,1.9,1.9,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-01-11,,Albanian Alternative,1.5,1.5,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-01-11,,ES,4.5,4.5,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-01-11,,ZBCG,21.7,21.7,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-01-09,2025-01-19,,Europe Now,25.0,25.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-01-09,2025-01-19,,Democratic Party of Socialists of Montenegro,23.0,23.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-01-09,2025-01-19,,United Reform Action,8.0,8.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-01-09,2025-01-19,,Bosniak Party,4.0,4.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-01-09,2025-01-19,,ES,7.0,7.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-01-09,2025-01-19,,ZBCG,20.0,20.0,
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-01-09,2025-01-19,,Europe Now,25.0,25.0,13.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-01-09,2025-01-19,,Democratic Party of Socialists of Montenegro,23.0,23.0,13.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-01-09,2025-01-19,,United Reform Action,8.0,8.0,13.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-01-09,2025-01-19,,Bosniak Party,4.0,4.0,13.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-01-09,2025-01-19,,ES,7.0,7.0,13.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-01-09,2025-01-19,,ZBCG,20.0,20.0,13.0
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-20,2025-01-22,,Europe Now,25.3,25.3,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-20,2025-01-22,,Democratic Party of Socialists of Montenegro,19.9,19.9,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-20,2025-01-22,,Democratic Montenegro,5.9,5.9,
@@ -44129,38 +44194,37 @@ ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-20,2025-01-22
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-20,2025-01-22,,Albanian Alternative,1.5,1.5,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-20,2025-01-22,,ES,5.1,5.1,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-20,2025-01-22,,ZBCG,19.2,19.2,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,Europe Now,20.0,20.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,Democratic Party of Socialists of Montenegro,21.0,21.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,Democratic Montenegro,7.0,7.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,United Reform Action,7.0,7.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,Bosniak Party,3.0,3.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,ES,7.0,7.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,ZBCG,20.0,20.0,
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,Europe Now,20.0,20.0,15.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,Democratic Party of Socialists of Montenegro,21.0,21.0,15.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,Democratic Montenegro,7.0,7.0,15.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,United Reform Action,7.0,7.0,15.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,Bosniak Party,3.0,3.0,15.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,ES,7.0,7.0,15.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-02-01,2025-02-11,,ZBCG,20.0,20.0,15.0
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-02-14,2025-02-21,,Europe Now,23.2,23.2,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-02-14,2025-02-21,,Democratic Party of Socialists of Montenegro,25.5,25.5,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-02-14,2025-02-21,,Democratic Montenegro,6.8,6.8,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-02-14,2025-02-21,,United Reform Action,2.8,2.8,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-02-14,2025-02-21,,Bosniak Party,7.2,7.2,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-02-14,2025-02-21,,Socialist People's Party of Montenegro,2.7,2.7,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-02-14,2025-02-21,,Albanian Alternative,1.9,1.9,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-02-14,2025-02-21,,Albanian Alternative,1.5,1.5,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-02-14,2025-02-21,,ES,3.2,3.2,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-02-14,2025-02-21,,ZBCG,17.7,17.7,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-03-10,2025-03-10,,Europe Now,21.9,21.9,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-03-10,2025-03-10,,Democratic Party of Socialists of Montenegro,25.9,25.9,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-03-10,2025-03-10,,Democratic Montenegro,6.5,6.5,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-03-10,2025-03-10,,United Reform Action,2.6,2.6,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-03-10,2025-03-10,,Bosniak Party,7.3,7.3,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-03-10,2025-03-10,,Socialist People's Party of Montenegro,2.8,2.8,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-03-10,2025-03-10,,Albanian Alternative,1.9,1.9,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-03-10,2025-03-10,,ES,3.5,3.5,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-03-10,2025-03-10,,ZBCG,18.9,18.9,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,Europe Now,22.0,22.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,Democratic Party of Socialists of Montenegro,23.0,23.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,Democratic Montenegro,8.0,8.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,United Reform Action,7.0,7.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,Bosniak Party,4.0,4.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,ES,9.0,9.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,ZBCG,16.0,16.0,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-02-28,,Europe Now,21.9,21.9,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-02-28,,Democratic Party of Socialists of Montenegro,25.9,25.9,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-02-28,,Democratic Montenegro,6.5,6.5,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-02-28,,United Reform Action,2.6,2.6,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-02-28,,Bosniak Party,7.3,7.3,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-02-28,,Socialist People's Party of Montenegro,2.8,2.8,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-02-28,,Albanian Alternative,1.5,1.5,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-02-28,,ES,3.5,3.5,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-01-09,2025-02-28,,ZBCG,18.9,18.9,
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,Europe Now,22.0,22.0,15.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,Democratic Party of Socialists of Montenegro,23.0,23.0,15.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,Democratic Montenegro,8.0,8.0,15.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,United Reform Action,7.0,7.0,15.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,ES,9.0,9.0,15.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-05,2025-05-14,,ZBCG,16.0,16.0,15.0
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-05-14,2025-05-14,,Europe Now,22.5,22.5,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-05-14,2025-05-14,,Democratic Party of Socialists of Montenegro,28.5,28.5,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-05-14,2025-05-14,,Democratic Montenegro,5.9,5.9,
@@ -44176,32 +44240,31 @@ ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-05-15,2025-05-15
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-05-15,2025-05-15,,United Reform Action,2.3,2.3,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-05-15,2025-05-15,,Bosniak Party,6.8,6.8,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-05-15,2025-05-15,,Socialist People's Party of Montenegro,2.5,2.5,
-ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-05-15,2025-05-15,,Albanian Alternative,1.9,1.9,
+ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-05-15,2025-05-15,,Albanian Alternative,1.6,1.6,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-05-15,2025-05-15,,ES,2.9,2.9,
 ME,2023–,Next Montenegrin parliamentary election,Borba,,,2025-05-15,2025-05-15,,ZBCG,21.8,21.8,
-ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,Europe Now,24.1,24.1,
-ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,Democratic Party of Socialists of Montenegro,25.8,25.8,
-ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,Democratic Montenegro,5.9,5.9,
-ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,United Reform Action,3.3,3.3,
-ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,Bosniak Party,7.2,7.2,
-ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,Socialist People's Party of Montenegro,0.4,0.4,
-ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,Albanian Alternative,5.3,5.3,
-ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,ES,1.3,1.3,
-ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,ZBCG,18.9,18.9,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-06-30,2025-06-30,,Europe Now,25.0,25.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-06-30,2025-06-30,,Democratic Party of Socialists of Montenegro,23.0,23.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-06-30,2025-06-30,,Democratic Montenegro,6.0,6.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-06-30,2025-06-30,,United Reform Action,5.0,5.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-06-30,2025-06-30,,Bosniak Party,3.0,3.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-06-30,2025-06-30,,ES,7.0,7.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-06-30,2025-06-30,,ZBCG,20.0,20.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,Europe Now,20.0,20.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,Democratic Party of Socialists of Montenegro,24.0,24.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,Democratic Montenegro,8.0,8.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,United Reform Action,7.0,7.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,Bosniak Party,4.0,4.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,ES,7.0,7.0,
-ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,ZBCG,18.0,18.0,
+ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,Europe Now,24.1,26.139,7.8
+ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,Democratic Party of Socialists of Montenegro,25.8,27.983,7.8
+ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,Democratic Montenegro,5.9,6.399,7.8
+ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,United Reform Action,3.3,3.579,7.8
+ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,Bosniak Party,7.2,7.809,7.8
+ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,Albanian Alternative,5.3,5.748,7.8
+ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,ES,1.3,1.41,7.8
+ME,2023–,Next Montenegrin parliamentary election,Stars up,,,2025-06-08,2025-06-08,,ZBCG,18.9,20.499,7.8
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-30,2025-06-09,,Europe Now,25.0,25.0,11.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-30,2025-06-09,,Democratic Party of Socialists of Montenegro,23.0,23.0,11.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-30,2025-06-09,,Democratic Montenegro,6.0,6.0,11.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-30,2025-06-09,,United Reform Action,5.0,5.0,11.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-30,2025-06-09,,Bosniak Party,3.0,3.0,11.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-30,2025-06-09,,ES,7.0,7.0,11.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-05-30,2025-06-09,,ZBCG,20.0,20.0,11.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,Europe Now,20.0,20.0,12.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,Democratic Party of Socialists of Montenegro,24.0,24.0,12.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,Democratic Montenegro,8.0,8.0,12.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,United Reform Action,7.0,7.0,12.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,Bosniak Party,4.0,4.0,12.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,ES,7.0,7.0,12.0
+ME,2023–,Next Montenegrin parliamentary election,Ipsos,,,2025-07-29,2025-08-12,,ZBCG,18.0,18.0,12.0
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2025-09-25,2025-10-06,,Europe Now,20.3,20.3,
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2025-09-25,2025-10-06,,Democratic Party of Socialists of Montenegro,25.8,25.8,
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2025-09-25,2025-10-06,,Democratic Montenegro,8.2,8.2,
@@ -44211,15 +44274,15 @@ ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2025-09-25,2025-10-06
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2025-09-25,2025-10-06,,Albanian Alternative,1.8,1.8,
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2025-09-25,2025-10-06,,ES,5.0,5.0,
 ME,2023–,Next Montenegrin parliamentary election,CEDEM,,,2025-09-25,2025-10-06,,ZBCG,23.5,23.5,
-ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-01-15,2026-01-15,,Europe Now,19.1,19.1,
-ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-01-15,2026-01-15,,Democratic Party of Socialists of Montenegro,25.2,25.2,
-ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-01-15,2026-01-15,,Democratic Montenegro,9.2,9.2,
-ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-01-15,2026-01-15,,United Reform Action,3.4,3.4,
-ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-01-15,2026-01-15,,Bosniak Party,5.6,5.6,
-ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-01-15,2026-01-15,,Socialist People's Party of Montenegro,2.6,2.6,
-ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-01-15,2026-01-15,,Albanian Alternative,1.9,1.9,
-ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-01-15,2026-01-15,,ES,5.7,5.7,
-ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-01-15,2026-01-15,,ZBCG,20.1,20.1,
+ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2025-12-06,2025-12-27,,Europe Now,19.1,19.1,
+ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2025-12-06,2025-12-27,,Democratic Party of Socialists of Montenegro,25.2,25.2,
+ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2025-12-06,2025-12-27,,Democratic Montenegro,9.2,9.2,
+ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2025-12-06,2025-12-27,,United Reform Action,3.4,3.4,
+ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2025-12-06,2025-12-27,,Bosniak Party,5.6,5.6,
+ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2025-12-06,2025-12-27,,Socialist People's Party of Montenegro,2.6,2.6,
+ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2025-12-06,2025-12-27,,Albanian Alternative,1.9,1.9,
+ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2025-12-06,2025-12-27,,ES,5.7,5.7,
+ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2025-12-06,2025-12-27,,ZBCG,20.1,20.1,
 ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-04-11,2026-04-23,,Europe Now,20.2,20.2,
 ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-04-11,2026-04-23,,Democratic Party of Socialists of Montenegro,26.3,26.3,
 ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-04-11,2026-04-23,,Democratic Montenegro,6.4,6.4,
@@ -44236,24 +44299,24 @@ ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-10-10,2026-10
 ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-10-10,2026-10-19,,Bosniak Party,6.6,6.6,
 ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-10-10,2026-10-19,,ES,7.1,7.1,
 ME,2023–,Next Montenegrin parliamentary election,Spektrum,,,2026-10-10,2026-10-19,,ZBCG,19.1,19.1,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,Europe Now,14.2,14.2,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,Democratic Party of Socialists of Montenegro,22.3,22.3,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,Democratic Montenegro,4.9,4.9,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,United Reform Action,9.1,9.1,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,Bosniak Party,3.2,3.2,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,Socialist People's Party of Montenegro,1.6,1.6,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,Albanian Alternative,0.8,0.8,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,ES,4.6,4.6,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,ZBCG,17.9,17.9,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,Europe Now,14.0,14.0,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,Democratic Party of Socialists of Montenegro,21.9,21.9,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,Democratic Montenegro,4.8,4.8,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,United Reform Action,9.3,9.3,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,Bosniak Party,3.3,3.3,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,Socialist People's Party of Montenegro,1.4,1.4,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,Albanian Alternative,0.7,0.7,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,ES,4.5,4.5,
-ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,ZBCG,17.8,17.8,
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,Europe Now,14.2,17.929,20.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,Democratic Party of Socialists of Montenegro,22.3,28.157,20.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,Democratic Montenegro,4.9,6.187,20.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,United Reform Action,9.1,11.49,20.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,Bosniak Party,3.2,4.04,20.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,Socialist People's Party of Montenegro,1.6,2.02,20.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,Albanian Alternative,0.8,1.01,20.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,ES,4.6,5.808,20.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-11-02,2026-11-10,,ZBCG,17.9,22.601,20.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,Europe Now,14.0,17.903,21.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,Democratic Party of Socialists of Montenegro,21.9,28.005,21.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,Democratic Montenegro,4.8,6.138,21.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,United Reform Action,9.3,11.893,21.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,Bosniak Party,3.3,4.22,21.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,Socialist People's Party of Montenegro,1.4,1.79,21.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,Albanian Alternative,0.7,0.895,21.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,ES,4.5,5.754,21.8
+ME,2023–,Next Montenegrin parliamentary election,ESA,,,2026-12-01,2026-12-08,,ZBCG,17.8,22.762,21.8
 MD,2025–,Next Moldovan parliamentary election,IMAS,,,2025-11-18,2025-12-04,1123,Party of Action and Solidarity,43.0,43.0,
 MD,2025–,Next Moldovan parliamentary election,IMAS,,,2025-11-18,2025-12-04,1123,Party of Socialists of the Republic of Moldova,18.6,18.6,
 MD,2025–,Next Moldovan parliamentary election,IMAS,,,2025-11-18,2025-12-04,1123,Party of Communists of the Republic of Moldova,5.2,5.2,
