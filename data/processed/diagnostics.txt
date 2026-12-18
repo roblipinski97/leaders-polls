@@ -301,8 +301,8 @@
      T02 rows=  15 [Results] no date column
      polls kept: 0  | start result: MISSING | end result: MISSING
 [LU] history: 2 cycles, 14 polls, 8 series, 3 government periods (3 matched to a series)
-[DE] Opinion polling for the next German federal election  (rev 1391907443)  window 2025-02-23 .. open
-   + T00 rows= 237 [Poll results > 2026] selected
+[DE] Opinion polling for the next German federal election  (rev 1392120913)  window 2025-02-23 .. open
+   + T00 rows= 241 [Poll results > 2026] selected
    + T01 rows= 206 [Poll results > 2025] selected
      T02 rows=  88 [Poll results > CDU and CSU] excluded heading
      T07 rows=   6 [By state > Mecklenburg-Vorpommern] excluded heading
@@ -313,9 +313,9 @@
      T17 rows=  50 [Constituency projections > Constituency pluralities] excluded heading
      T18 rows=  22 [Constituency projections > By probability] excluded heading
      T19 rows=  22 [Constituency projections > Second place] excluded heading
-     polls kept: 441  | start result: yes
-[DE] Opinion polling for the next German federal election  (rev 1391907443)  window 2025-02-23 .. open
-   + T00 rows= 237 [Poll results > 2026] selected
+     polls kept: 445  | start result: yes
+[DE] Opinion polling for the next German federal election  (rev 1392120913)  window 2025-02-23 .. open
+   + T00 rows= 241 [Poll results > 2026] selected
    + T01 rows= 206 [Poll results > 2025] selected
      T02 rows=  88 [Poll results > CDU and CSU] excluded heading
      T07 rows=   6 [By state > Mecklenburg-Vorpommern] excluded heading
@@ -326,7 +326,7 @@
      T17 rows=  50 [Constituency projections > Constituency pluralities] excluded heading
      T18 rows=  22 [Constituency projections > By probability] excluded heading
      T19 rows=  22 [Constituency projections > Second place] excluded heading
-     polls kept: 441  | start result: yes
+     polls kept: 445  | start result: yes
 [DE] Opinion polling for the 2025 German federal election  (rev 1391907442)  window 2021-09-26 .. 2025-02-23
    + T00 rows=  70 [Poll results > 2025] selected
    + T01 rows= 263 [Poll results > 2024] selected
@@ -409,13 +409,13 @@
      T04 rows=  17 [Results > Results by state > Constituency seats] no date column
      T05 rows=  17 [Results > Results by state > List seats] no date column
      polls kept: 7  | start result: MISSING | end result: yes
-[DE] history: 8 cycles, 4248 polls, 9 series, 8 government periods (8 matched to a series)
-[AT] Next Austrian legislative election  (rev 1391100655)  window 2024-09-29 .. open
+[DE] history: 8 cycles, 4252 polls, 9 series, 8 government periods (8 matched to a series)
+[AT] Next Austrian legislative election  (rev 1392202805)  window 2024-09-29 .. open
    + T00 rows=  52 [Opinion polls > Nationwide > 2026] selected
    + T01 rows=  51 [Opinion polls > Nationwide > 2025] selected
    + T02 rows=  20 [Opinion polls > Nationwide > 2024] selected
      polls kept: 119  | start result: yes
-[AT] Next Austrian legislative election  (rev 1391100655)  window 2024-09-29 .. open
+[AT] Next Austrian legislative election  (rev 1392202805)  window 2024-09-29 .. open
    + T00 rows=  52 [Opinion polls > Nationwide > 2026] selected
    + T01 rows=  51 [Opinion polls > Nationwide > 2025] selected
    + T02 rows=  20 [Opinion polls > Nationwide > 2024] selected
@@ -898,13 +898,13 @@
      polls kept: 0  | start result: MISSING | end result: MISSING
      joint lists: The Progressives (Latvia) + Movement For! x5 -> The Progressives (Latvia); Latvian Russian Union + Sovereign Power (Latvia) x5 -> Sovereign Power (Latvia)
 [LV] history: 2 cycles, 132 polls, 22 series, 5 government periods (5 matched to a series)
-[LT] 2028 Lithuanian parliamentary election  (rev 1391744841)  window 2024-10-13 .. open
+[LT] 2028 Lithuanian parliamentary election  (rev 1392131573)  window 2024-10-13 .. open
      T00 rows=  10 [Political parties] no date column
    + T01 rows=  26 [Opinion polls > 2026] selected
    + T02 rows=  36 [Opinion polls > 2025] selected
    + T03 rows=   7 [Opinion polls > 2024] selected
      polls kept: 51  | start result: yes
-[LT] 2028 Lithuanian parliamentary election  (rev 1391744841)  window 2024-10-13 .. open
+[LT] 2028 Lithuanian parliamentary election  (rev 1392131573)  window 2024-10-13 .. open
      T00 rows=  10 [Political parties] no date column
    + T01 rows=  26 [Opinion polls > 2026] selected
    + T02 rows=  36 [Opinion polls > 2025] selected
@@ -1046,14 +1046,14 @@
      polls kept: 83  | start result: yes | end result: yes
      joint lists: FA + FV x79 -> FA
 [ES] history: 11 cycles, 3245 polls, 14 series, 10 government periods (10 matched to a series)
-[PT] Opinion polling for the next Portuguese legislative election  (rev 1391557989)  window 2025-05-18 .. open
+[PT] Opinion polling for the next Portuguese legislative election  (rev 1392080790)  window 2025-05-18 .. open
    + T00 rows=  61 [Nationwide polling > Polling] selected
      T02 rows=  39 [Leadership polls > Preferred prime minister] excluded heading
      T03 rows=  30 [Leadership polls > Party leaders' approval/disapproval ratings] excluded heading
      T04 rows=  18 [Leadership polls > Party leaders' ratings] excluded heading
      T05 rows=  46 [Leadership polls > Cabinet approval/disapproval ratings] excluded heading
      polls kept: 57  | start result: yes
-[PT] Opinion polling for the next Portuguese legislative election  (rev 1391557989)  window 2025-05-18 .. open
+[PT] Opinion polling for the next Portuguese legislative election  (rev 1392080790)  window 2025-05-18 .. open
    + T00 rows=  61 [Nationwide polling > Polling] selected
      T02 rows=  39 [Leadership polls > Preferred prime minister] excluded heading
      T03 rows=  30 [Leadership polls > Party leaders' approval/disapproval ratings] excluded heading
@@ -1117,7 +1117,7 @@
      polls kept: 76  | start result: yes | end result: yes
      joint lists: PSD + CDS–PP x4 -> None
 [PT] history: 9 cycles, 993 polls, 13 series, 9 government periods (9 matched to a series)
-[IT] Opinion polling for the next Italian general election  (rev 1392039536)  window 2022-09-25 .. open
+[IT] Opinion polling for the next Italian general election  (rev 1392219965)  window 2022-09-25 .. open
      T00 rows=  23 [Pollsters > Rankings > Doppia Cifra] no date column
      T01 rows=  15 [Pollsters > Rankings > Polling Forecast] no date column
      T02 rows=  20 [Pollsters > Rankings > PolitPro] no date column
@@ -1125,7 +1125,7 @@
      T04 rows=  12 [Polling aggregations > Party vote aggregations] no pollster/sample column
      T05 rows=   7 [Polling aggregations > Party seats aggregations > Chamber of Deputies] no pollster/sample column
      T06 rows=   5 [Polling aggregations > Party seats aggregations > Senate of the Republ] no pollster/sample column
-   + T12 rows=  74 [Party vote > 2026] selected
+   + T12 rows=  76 [Party vote > 2026] selected
    + T13 rows= 219 [Party vote > 2026] selected
    + T14 rows= 220 [Party vote > 2025] selected
    + T15 rows= 114 [Party vote > 2024] selected
@@ -1137,12 +1137,13 @@
      T21 rows=  13 [Seat projections > Stabilicum electoral law > CSX vs. CDX (with FN)] excluded heading
      T28 rows=   6 [Seat projections > Rosatellum electoral law > CSX vs. CDX] excluded heading
      T31 rows=   5 [Demographic and sub-national polls > By age > 18–24-year-olds] excluded heading
-     T41 rows=   5 [Demographic and sub-national polls > By regions] only 0 party columns
-     T42 rows=  20 [Demographic and sub-national polls > By regions] only 0 party columns
-     T48 rows=   5 [Demographic and sub-national polls > By football team supported] excluded heading
+     T41 rows=  20 [Demographic and sub-national polls > By regions] only 0 party columns
+     T42 rows=   5 [Demographic and sub-national polls > By regions] only 0 party columns
+     T43 rows=   5 [Demographic and sub-national polls > By regions] excluded heading
      T49 rows=   5 [Demographic and sub-national polls > By football team supported] excluded heading
-     polls kept: 1200  | start result: yes
-[IT] Opinion polling for the next Italian general election  (rev 1392039536)  window 2022-09-25 .. open
+     T50 rows=   5 [Demographic and sub-national polls > By football team supported] excluded heading
+     polls kept: 1202  | start result: yes
+[IT] Opinion polling for the next Italian general election  (rev 1392219965)  window 2022-09-25 .. open
      T00 rows=  23 [Pollsters > Rankings > Doppia Cifra] no date column
      T01 rows=  15 [Pollsters > Rankings > Polling Forecast] no date column
      T02 rows=  20 [Pollsters > Rankings > PolitPro] no date column
@@ -1150,7 +1151,7 @@
      T04 rows=  12 [Polling aggregations > Party vote aggregations] no pollster/sample column
      T05 rows=   7 [Polling aggregations > Party seats aggregations > Chamber of Deputies] no pollster/sample column
      T06 rows=   5 [Polling aggregations > Party seats aggregations > Senate of the Republ] no pollster/sample column
-   + T12 rows=  74 [Party vote > 2026] selected
+   + T12 rows=  76 [Party vote > 2026] selected
    + T13 rows= 219 [Party vote > 2026] selected
    + T14 rows= 220 [Party vote > 2025] selected
    + T15 rows= 114 [Party vote > 2024] selected
@@ -1162,11 +1163,12 @@
      T21 rows=  13 [Seat projections > Stabilicum electoral law > CSX vs. CDX (with FN)] excluded heading
      T28 rows=   6 [Seat projections > Rosatellum electoral law > CSX vs. CDX] excluded heading
      T31 rows=   5 [Demographic and sub-national polls > By age > 18–24-year-olds] excluded heading
-     T41 rows=   5 [Demographic and sub-national polls > By regions] only 0 party columns
-     T42 rows=  20 [Demographic and sub-national polls > By regions] only 0 party columns
-     T48 rows=   5 [Demographic and sub-national polls > By football team supported] excluded heading
+     T41 rows=  20 [Demographic and sub-national polls > By regions] only 0 party columns
+     T42 rows=   5 [Demographic and sub-national polls > By regions] only 0 party columns
+     T43 rows=   5 [Demographic and sub-national polls > By regions] excluded heading
      T49 rows=   5 [Demographic and sub-national polls > By football team supported] excluded heading
-     polls kept: 1200  | start result: yes
+     T50 rows=   5 [Demographic and sub-national polls > By football team supported] excluded heading
+     polls kept: 1202  | start result: yes
 [IT] Opinion polling for the 2022 Italian general election  (rev 1382690771)  window 2018-03-04 .. 2022-09-25
      T00 rows=   5 [Polling aggregation] no date column
      T01 rows=   6 [Polling aggregation] no date column
@@ -1227,7 +1229,7 @@
      polls kept: 0  | start result: MISSING | end result: MISSING
      joint lists: Together (Italy) + Popular Civic List x1 -> None; More Europe + Together (Italy) + Popular Civic List x4 -> None; Article One (political party) + Progressive Camp x1 -> None
      joint lists: Italian Left + Green Europe x35 -> None; Article One (political party) + Italian Left x50 -> None
-[IT] history: 6 cycles, 5136 polls, 40 series, 12 government periods (7 matched to a series)
+[IT] history: 6 cycles, 5138 polls, 40 series, 12 government periods (7 matched to a series)
 [MT] Opinion polling for the 2026 Maltese general election  (rev 1362550523)  window 2022-03-26 .. 2026-05-30
    + T00 rows=  31 [Party polling > Expressing a Preference] selected
      T01 rows=  14 [Party polling > Complete Data] 
@@ -1266,11 +1268,11 @@
      joint lists: Democratic Party (Malta) + Democratic Alternative (Malta) x18 -> None
      joint lists: AD+PD + Momentum (political party) x15 -> AD+PD
 [MT] history: 4 cycles, 120 polls, 4 series, 4 government periods (4 matched to a series)
-[GR] Opinion polling for the next Greek parliamentary election  (rev 1391918735)  window 2023-06-25 .. open
+[GR] Opinion polling for the next Greek parliamentary election  (rev 1392207022)  window 2023-06-25 .. open
    + T00 rows= 353 [Voting intention estimates > Polling] selected
      T03 rows=   5 [Polling aggregations] no date column
      polls kept: 348  | start result: yes
-[GR] Opinion polling for the next Greek parliamentary election  (rev 1391918735)  window 2023-06-25 .. open
+[GR] Opinion polling for the next Greek parliamentary election  (rev 1392207022)  window 2023-06-25 .. open
    + T00 rows= 353 [Voting intention estimates > Polling] selected
      T03 rows=   5 [Polling aggregations] no date column
      polls kept: 348  | start result: yes
@@ -1320,7 +1322,7 @@
      T07 rows=   6 [Local sample > Kraków] excluded heading
      T09 rows= 126 [Seat projection] excluded heading
      T10 rows=   5 [Senate seats projection] excluded heading
-     T11 rows=  63 [Government approval ratings > President Karol Nawrocki] excluded heading
+     T11 rows=  64 [Government approval ratings > President Karol Nawrocki] excluded heading
      T12 rows=  49 [Government approval ratings > Prime Minister Donald Tusk] excluded heading
      T13 rows=  76 [Government approval ratings > Third Tusk government] excluded heading
      T14 rows=   9 [Government approval ratings > School grade scale rankings] excluded heading
@@ -1336,7 +1338,7 @@
      T07 rows=   6 [Local sample > Kraków] excluded heading
      T09 rows= 126 [Seat projection] excluded heading
      T10 rows=   5 [Senate seats projection] excluded heading
-     T11 rows=  63 [Government approval ratings > President Karol Nawrocki] excluded heading
+     T11 rows=  64 [Government approval ratings > President Karol Nawrocki] excluded heading
      T12 rows=  49 [Government approval ratings > Prime Minister Donald Tusk] excluded heading
      T13 rows=  76 [Government approval ratings > Third Tusk government] excluded heading
      T14 rows=   9 [Government approval ratings > School grade scale rankings] excluded heading
@@ -1423,16 +1425,16 @@
 [PL] history: unmapped party keys (top): [('Agreement (political party)', 210), ('United Poland', 175), ('Nonpartisan Local Government Activists', 69), ('AGROunia', 66), ('Poland Comes First', 55), ('Polish Coalition + Poland 2050', 53), ('Poland Together', 50), ('There is One Poland', 39), ('Solidarity (Polish trade union)', 36), ('AGROunia + Agreement (political party)', 36), ('Bezpartyjni Samorządowcy', 25), ('National Party of Retirees and Pensioners', 23), ('Centre Agreement', 17), ("Solidarity Citizens' Committee", 17), ('Liberal Democratic Congress', 17), ('Party X', 17), ('Movement for the Republic', 16), ("Peasants' Agreement", 16), ('Real Politics Union', 13), ('Nonpartisan local government activists', 13), ('Christian National Union', 11), ('Christian-Peasant Party', 9), ('Party of Christian Democrats', 9), ('Christian National Union + Christian-Peasant Party + Party of Christian Democrats + Conservative Party (Poland)', 6), ('Conservative Party (Poland)', 6)]
      [PL] government parties not matched to a series: ['Bielecki (Liberal Democratic Congress)']
 [PL] history: 10 cycles, 2784 polls, 22 series, 18 government periods (16 matched to a series)
-[CZ] Next Czech parliamentary election  (rev 1391358725)  window 2025-10-04 .. open
+[CZ] Next Czech parliamentary election  (rev 1392117360)  window 2025-10-04 .. open
      T00 rows=   9 [Background > 2025 election] no date column
-   + T01 rows=  32 [Opinion polls > Party polls] selected
+   + T01 rows=  33 [Opinion polls > Party polls] selected
      T02 rows=   6 [Opinion polls > Coalition polls] excluded heading (weak, deepest)
-     polls kept: 31  | start result: yes
-[CZ] Next Czech parliamentary election  (rev 1391358725)  window 2025-10-04 .. open
+     polls kept: 32  | start result: yes
+[CZ] Next Czech parliamentary election  (rev 1392117360)  window 2025-10-04 .. open
      T00 rows=   9 [Background > 2025 election] no date column
-   + T01 rows=  32 [Opinion polls > Party polls] selected
+   + T01 rows=  33 [Opinion polls > Party polls] selected
      T02 rows=   6 [Opinion polls > Coalition polls] excluded heading (weak, deepest)
-     polls kept: 31  | start result: yes
+     polls kept: 32  | start result: yes
 [CZ] Opinion polling for the 2025 Czech parliamentary election  (rev 1334119810)  window 2021-10-09 .. 2025-10-04
    + T02 rows= 187 [Party and election coalition polling > Polls] selected
      T03 rows=  82 [Party and election coalition polling > Seat projections] excluded heading
@@ -1476,7 +1478,7 @@
      polls kept: 24  | start result: yes | end result: yes
      joint lists: Christian and Democratic Union – Czechoslovak People's Party x2 -> None
      joint lists: Tricolour + Svobodní x1 -> None
-[CZ] history: 7 cycles, 745 polls, 27 series, 15 government periods (12 matched to a series)
+[CZ] history: 7 cycles, 746 polls, 27 series, 15 government periods (12 matched to a series)
 [SK] Opinion polling for the next Slovak parliamentary election  (rev 1391204797)  window 2023-09-30 .. open
    + T00 rows= 129 [Electoral polling > Voting intention estimates] selected
      T01 rows=   6 [Electoral polling > Voting intention estimates > Scenario Polls] excluded heading
@@ -1530,17 +1532,17 @@
      joint lists: Party of the Hungarian Community + Hungarian Community Co-op x20 -> Most–Híd; Modrí + Democrats (Slovakia) x4 -> None; Party of the Hungarian Community + Ö-S + Most–Híd x18 -> Most–Híd; Hungarian Forum + Party of the Hungarian Community + Ö-S x2 -> None
      joint lists: Slovakia (political party) + For the People (Slovakia) x6 -> None
 [SK] history: 4 cycles, 373 polls, 20 series, 8 government periods (6 matched to a series)
-[HU] Opinion polling for the 2030 Hungarian parliamentary election  (rev 1391915082)  window 2026-04-12 .. open
+[HU] Opinion polling for the 2030 Hungarian parliamentary election  (rev 1392068223)  window 2026-04-12 .. open
      T00 rows=  16 [Pollster bias] no date column
    + T03 rows=  40 [Polling > 2026] selected
-     T04 rows=   6 [Preferred prime minister > Suitability as Prime Minister > Péter Magya] excluded heading
-     T05 rows=   7 [Preferred prime minister > Suitability as Prime Minister > Viktor Orbá] excluded heading
+     T04 rows=   7 [Preferred prime minister > Suitability as Prime Minister > Péter Magya] excluded heading
+     T05 rows=   8 [Preferred prime minister > Suitability as Prime Minister > Viktor Orbá] excluded heading
      polls kept: 38  | start result: yes
-[HU] Opinion polling for the 2030 Hungarian parliamentary election  (rev 1391915082)  window 2026-04-12 .. open
+[HU] Opinion polling for the 2030 Hungarian parliamentary election  (rev 1392068223)  window 2026-04-12 .. open
      T00 rows=  16 [Pollster bias] no date column
    + T03 rows=  40 [Polling > 2026] selected
-     T04 rows=   6 [Preferred prime minister > Suitability as Prime Minister > Péter Magya] excluded heading
-     T05 rows=   7 [Preferred prime minister > Suitability as Prime Minister > Viktor Orbá] excluded heading
+     T04 rows=   7 [Preferred prime minister > Suitability as Prime Minister > Péter Magya] excluded heading
+     T05 rows=   8 [Preferred prime minister > Suitability as Prime Minister > Viktor Orbá] excluded heading
      polls kept: 38  | start result: yes
 [HU] Opinion polling for the 2026 Hungarian parliamentary election  (rev 1374350543)  window 2022-04-03 .. 2026-04-12
      T00 rows=  16 [Pollster bias > Pollsters] no date column
@@ -1673,12 +1675,12 @@
      (history) 2000 Slovenian parliamentary election: dropped, median poll total 51% (not vote shares?)
      joint lists: The Left (Slovenia) + Vesna – Green Party x47 -> The Left (Slovenia); Greens of Slovenia + Party of Generations x27 -> Greens of Slovenia; New Slovenia + Slovenian People's Party + Focus of Marko Lot x1 -> None; Slovenian People's Party + Concretely x6 -> None; Resni.ca + Good State (Slovenia) x1 -> None
 [SI] history: 6 cycles, 491 polls, 29 series, 11 government periods (11 matched to a series)
-[HR] Opinion polling for the next Croatian parliamentary election  (rev 1389985019)  window 2024-04-17 .. open
-   + T01 rows=  86 [Party standings] selected
+[HR] Opinion polling for the next Croatian parliamentary election  (rev 1392118500)  window 2024-04-17 .. open
+   + T01 rows=  87 [Party standings] selected
      polls kept: 75  | start result: yes
      joint lists: Homeland Movement (Croatia) + Home and National Rally x14 -> Homeland Movement (Croatia)
-[HR] Opinion polling for the next Croatian parliamentary election  (rev 1389985019)  window 2024-04-17 .. open
-   + T01 rows=  86 [Party standings] selected
+[HR] Opinion polling for the next Croatian parliamentary election  (rev 1392118500)  window 2024-04-17 .. open
+   + T01 rows=  87 [Party standings] selected
      polls kept: 75  | start result: yes
 [HR] Opinion polling for the 2024 Croatian parliamentary election  (rev 1384367352)  window 2020-07-05 .. 2024-04-17
      T00 rows=   5 [Party standings] not similar to main table (overlap 0.00, same section True)
