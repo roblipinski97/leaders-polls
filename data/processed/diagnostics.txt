@@ -206,12 +206,12 @@
      joint lists: Together (coalition) + Miscellaneous centre x2 -> None; Miscellaneous right + The Republicans (France) x17 -> Miscellaneous right; La France insoumise + French Communist Party + The Ecologist x1 -> None; Sovereigntist Right (French politics) + Miscellaneous right x1 -> None; The Republicans (France) + The Republicans (France) (2) x14 -> None; Miscellaneous right + The Republicans (France) + The Republi x1 -> None
      joint lists: La France Insoumise + The Ecologists + French Communist Part x1 -> None
 [FR] history: 7 cycles, 242 polls, 27 series, 16 government periods (16 matched to a series)
-[NL] Next Dutch general election  (rev 1392474814)  window 2025-10-29 .. open
-     T00 rows=  59 [Opinion polls > Seats] excluded heading
+[NL] Next Dutch general election  (rev 1392665320)  window 2025-10-29 .. open
+     T00 rows=  60 [Opinion polls > Seats] excluded heading
    + T01 rows=  21 [Opinion polls > Vote share] selected
      polls kept: 20  | start result: yes
-[NL] Next Dutch general election  (rev 1392474814)  window 2025-10-29 .. open
-     T00 rows=  59 [Opinion polls > Seats] excluded heading
+[NL] Next Dutch general election  (rev 1392665320)  window 2025-10-29 .. open
+     T00 rows=  60 [Opinion polls > Seats] excluded heading
    + T01 rows=  21 [Opinion polls > Vote share] selected
      polls kept: 20  | start result: yes
 [NL] Opinion polling for the 2025 Dutch general election  (rev 1381269072)  window 2023-11-22 .. 2025-10-29
@@ -462,12 +462,12 @@
      T02 rows=  12 [Results > Results by state] no date column
      polls kept: 0  | start result: MISSING | end result: MISSING
 [AT] history: 7 cycles, 1075 polls, 15 series, 12 government periods (11 matched to a series)
-[DK] Next Danish general election  (rev 1391532818)  window 2026-03-24 .. open
-   + T01 rows=  47 [Opinion polls > Nationwide polls] selected
-     polls kept: 46  | start result: yes
-[DK] Next Danish general election  (rev 1391532818)  window 2026-03-24 .. open
-   + T01 rows=  47 [Opinion polls > Nationwide polls] selected
-     polls kept: 46  | start result: yes
+[DK] Next Danish general election  (rev 1392665227)  window 2026-03-24 .. open
+   + T01 rows=  49 [Opinion polls > Nationwide polls] selected
+     polls kept: 48  | start result: yes
+[DK] Next Danish general election  (rev 1392665227)  window 2026-03-24 .. open
+   + T01 rows=  49 [Opinion polls > Nationwide polls] selected
+     polls kept: 48  | start result: yes
 [DK] Opinion polling for the 2026 Danish general election  (rev 1351589086)  window 2022-11-01 .. 2026-03-24
    + T01 rows=  36 [Opinion polls > 2026] selected
    + T02 rows=  64 [Opinion polls > 2025] selected
@@ -518,14 +518,14 @@
 [DK] 2001 Danish general election  (rev 1351313528)  window 1998-03-11 .. 2001-11-20
      T00 rows=  42 [Results] no date column
      polls kept: 0  | start result: MISSING | end result: MISSING
-[DK] history: 6 cycles, 1167 polls, 14 series, 6 government periods (6 matched to a series)
-[SE] 2030 Swedish general election  (rev 1392505100)  window 2026-09-13 .. open
+[DK] history: 6 cycles, 1169 polls, 14 series, 6 government periods (6 matched to a series)
+[SE] 2030 Swedish general election  (rev 1392575704)  window 2026-09-13 .. open
      T00 rows=   8 [Political parties] no date column
    + T01 rows=  22 [Opinion polls > 2026] selected
      T02 rows=   7 [Opinion polls > Seat projections] excluded heading
      T03 rows=   7 [Opinion polls > Leadership polling] excluded heading
      polls kept: 20  | start result: yes
-[SE] 2030 Swedish general election  (rev 1392505100)  window 2026-09-13 .. open
+[SE] 2030 Swedish general election  (rev 1392575704)  window 2026-09-13 .. open
      T00 rows=   8 [Political parties] no date column
    + T01 rows=  22 [Opinion polls > 2026] selected
      T02 rows=   7 [Opinion polls > Seat projections] excluded heading
@@ -1117,7 +1117,7 @@
      polls kept: 76  | start result: yes | end result: yes
      joint lists: PSD + CDS–PP x4 -> None
 [PT] history: 9 cycles, 993 polls, 13 series, 9 government periods (9 matched to a series)
-[IT] Opinion polling for the next Italian general election  (rev 1392383713)  window 2022-09-25 .. open
+[IT] Opinion polling for the next Italian general election  (rev 1392677669)  window 2022-09-25 .. open
      T00 rows=  23 [Pollsters > Rankings > Doppia Cifra] no date column
      T01 rows=  15 [Pollsters > Rankings > Polling Forecast] no date column
      T02 rows=  20 [Pollsters > Rankings > PolitPro] no date column
@@ -1143,7 +1143,7 @@
      T49 rows=   5 [Demographic and sub-national polls > By football team supported] excluded heading
      T50 rows=   5 [Demographic and sub-national polls > By football team supported] excluded heading
      polls kept: 1208  | start result: yes
-[IT] Opinion polling for the next Italian general election  (rev 1392383713)  window 2022-09-25 .. open
+[IT] Opinion polling for the next Italian general election  (rev 1392677669)  window 2022-09-25 .. open
      T00 rows=  23 [Pollsters > Rankings > Doppia Cifra] no date column
      T01 rows=  15 [Pollsters > Rankings > Polling Forecast] no date column
      T02 rows=  20 [Pollsters > Rankings > PolitPro] no date column
@@ -1768,17 +1768,17 @@
      joint lists: We can! (Croatia) + Workers' Front (Croatia) x1 -> None
      joint lists: Homeland Movement (Croatia) + Home and National Rally x14 -> Homeland Movement (Croatia)
 [HR] history: 4 cycles, 357 polls, 23 series, 4 government periods (3 matched to a series)
-[RO] Next Romanian parliamentary election  (rev 1391870022)  window 2024-12-01 .. open
+[RO] Next Romanian parliamentary election  (rev 1392661003)  window 2024-12-01 .. open
      T00 rows=  11 [Electoral system > Parliamentary composition] no date column
    + T01 rows=  47 [Opinion polls > Party polls] selected
-     T03 rows=   5 [Opinion polls > Age groups] excluded heading
+     T03 rows=   9 [Opinion polls > Age groups] excluded heading
      T04 rows=   7 [Opinion polls > Politician approval ratings] excluded heading
      T05 rows=  10 [Opinion polls > National approval rating] excluded heading
      polls kept: 45  | start result: yes
-[RO] Next Romanian parliamentary election  (rev 1391870022)  window 2024-12-01 .. open
+[RO] Next Romanian parliamentary election  (rev 1392661003)  window 2024-12-01 .. open
      T00 rows=  11 [Electoral system > Parliamentary composition] no date column
    + T01 rows=  47 [Opinion polls > Party polls] selected
-     T03 rows=   5 [Opinion polls > Age groups] excluded heading
+     T03 rows=   9 [Opinion polls > Age groups] excluded heading
      T04 rows=   7 [Opinion polls > Politician approval ratings] excluded heading
      T05 rows=  10 [Opinion polls > National approval rating] excluded heading
      polls kept: 45  | start result: yes
@@ -1813,7 +1813,7 @@
 [BG] Next Bulgarian parliamentary election  (rev 1391731269)  window 2026-04-19 .. open
    + T00 rows=  14 [Opinion polls > Poll results] selected
      polls kept: 13  | start result: yes
-[BG] 2026 Bulgarian parliamentary election  (rev 1391699195)  window 2024-10-27 .. 2026-04-19
+[BG] 2026 Bulgarian parliamentary election  (rev 1392658563)  window 2024-10-27 .. 2026-04-19
      T00 rows=   9 [Political parties > Parliamentary parties] no date column
      T01 rows=  62 [Political parties > Contesting parties and coalitions] no date column
    + T02 rows=  60 [Opinion polls] selected
