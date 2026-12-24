@@ -4543,6 +4543,14 @@ GB,2024–,Opinion polling for the next United Kingdom general election,YouGov,T
 GB,2024–,Opinion polling for the next United Kingdom general election,YouGov,The Times/Sky News,GB,2026-12-20,2026-12-21,2081,Scottish National Party,2.0,2.0,
 GB,2024–,Opinion polling for the next United Kingdom general election,YouGov,The Times/Sky News,GB,2026-12-20,2026-12-21,2081,Plaid Cymru,1.0,1.0,
 GB,2024–,Opinion polling for the next United Kingdom general election,YouGov,The Times/Sky News,GB,2026-12-20,2026-12-21,2081,Restore Britain,5.0,5.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-18,2026-12-21,2150,Labour Party (UK),29.0,29.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-18,2026-12-21,2150,Conservative Party (UK),24.0,24.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-18,2026-12-21,2150,Reform UK,20.0,20.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-18,2026-12-21,2150,Liberal Democrats (UK),10.0,10.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-18,2026-12-21,2150,Green parties in the United Kingdom,8.0,8.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-18,2026-12-21,2150,Scottish National Party,3.0,3.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-18,2026-12-21,2150,Plaid Cymru,1.0,1.0,
+GB,2024–,Opinion polling for the next United Kingdom general election,More in Common,N/A,GB,2026-12-18,2026-12-21,2150,Restore Britain,5.0,5.0,
 GB,2024–,Opinion polling for the next United Kingdom general election,Survation,N/A,UK,2026-12-18,2026-12-22,2006,Labour Party (UK),29.0,29.0,
 GB,2024–,Opinion polling for the next United Kingdom general election,Survation,N/A,UK,2026-12-18,2026-12-22,2006,Conservative Party (UK),21.0,21.0,
 GB,2024–,Opinion polling for the next United Kingdom general election,Survation,N/A,UK,2026-12-18,2026-12-22,2006,Reform UK,22.0,22.0,
@@ -43930,6 +43938,21 @@ HR,2024–,Opinion polling for the next Croatian parliamentary election,Promocij
 HR,2024–,Opinion polling for the next Croatian parliamentary election,Promocija plus,,,2026-12-06,2026-12-06,,Croatian Party of Pensioners,0.7,0.877,20.2
 HR,2024–,Opinion polling for the next Croatian parliamentary election,Promocija plus,,,2026-12-06,2026-12-06,,Croatian People's Party – Liberal Democrats,0.8,1.003,20.2
 HR,2024–,Opinion polling for the next Croatian parliamentary election,Promocija plus,,,2026-12-06,2026-12-06,,Drito (political party),1.7,2.13,20.2
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Croatian Democratic Union,25.6,30.659,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Social Democratic Party of Croatia,16.2,19.401,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Homeland Movement (Croatia),2.8,3.353,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Home and National Rally,1.1,1.317,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Law and Justice (Croatia),0.7,0.838,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,We Can! (Croatia),13.1,15.689,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,The Bridge (Croatia),11.5,13.772,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Croatian Sovereignists,0.5,0.599,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Istrian Democratic Assembly,1.7,2.036,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Independent Platform of the North,0.8,0.958,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Centre (Croatian political party),0.6,0.719,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Croatian Peasant Party,0.8,0.958,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Croatian Party of Pensioners,1.6,1.916,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Croatian People's Party – Liberal Democrats,0.5,0.599,16.5
+HR,2024–,Opinion polling for the next Croatian parliamentary election,Ipsos,,,2026-12-23,2026-12-23,,Drito (political party),1.5,1.796,16.5
 RO,2024–,Next Romanian parliamentary election,Avangarde [ link removed ],,,2025-01-10,2025-01-16,1354,Social Democratic Party (Romania),22.0,22.0,
 RO,2024–,Next Romanian parliamentary election,Avangarde [ link removed ],,,2025-01-10,2025-01-16,1354,Alliance for the Union of Romanians,29.0,29.0,
 RO,2024–,Next Romanian parliamentary election,Avangarde [ link removed ],,,2025-01-10,2025-01-16,1354,National Liberal Party (Romania),13.0,13.0,
@@ -44328,6 +44351,12 @@ BG,2026–,Next Bulgarian parliamentary election,Myara,,,2026-11-26,2026-12-06,8
 BG,2026–,Next Bulgarian parliamentary election,Myara,,,2026-11-26,2026-12-06,802,"Morality, Unity, Honour",3.2,3.2,
 BG,2026–,Next Bulgarian parliamentary election,Myara,,,2026-11-26,2026-12-06,802,Velichie,3.1,3.1,
 BG,2026–,Next Bulgarian parliamentary election,Myara,,,2026-11-26,2026-12-06,802,Bulgarian Socialist Party,3.4,3.4,
+BG,2026–,Next Bulgarian parliamentary election,Market Links,,,2026-12-08,2026-12-20,1006,Progressive Bulgaria,38.6,39.63,2.7
+BG,2026–,Next Bulgarian parliamentary election,Market Links,,,2026-12-08,2026-12-20,1006,GERB–SDS,13.9,14.271,2.7
+BG,2026–,Next Bulgarian parliamentary election,Market Links,,,2026-12-08,2026-12-20,1006,We Continue the Change,9.6,9.856,2.7
+BG,2026–,Next Bulgarian parliamentary election,Market Links,,,2026-12-08,2026-12-20,1006,Democratic Bulgaria,8.2,8.419,2.7
+BG,2026–,Next Bulgarian parliamentary election,Market Links,,,2026-12-08,2026-12-20,1006,Movement for Rights and Freedoms,6.8,6.982,2.7
+BG,2026–,Next Bulgarian parliamentary election,Market Links,,,2026-12-08,2026-12-20,1006,Revival (Bulgaria),6.1,6.263,2.7
 RS,2023–,Opinion polling for the 2026 Serbian parliamentary election,Faktor Plus,,,2024-09-27,2024-09-27,2000,Serbia Must Not Stop,54.0,54.0,
 RS,2023–,Opinion polling for the 2026 Serbian parliamentary election,Faktor Plus,,,2024-09-27,2024-09-27,2000,Party of Freedom and Justice,8.0,8.0,
 RS,2023–,Opinion polling for the 2026 Serbian parliamentary election,Faktor Plus,,,2024-09-27,2024-09-27,2000,Serbia Centre,2.5,2.5,
