@@ -1260,11 +1260,11 @@
      joint lists: Democratic Party (Malta) + Democratic Alternative (Malta) x18 -> None
      joint lists: AD+PD + Momentum (political party) x15 -> AD+PD
 [MT] history: 4 cycles, 120 polls, 4 series, 4 government periods (4 matched to a series)
-[GR] Opinion polling for the next Greek parliamentary election  (rev 1393152971)  window 2023-06-25 .. open
+[GR] Opinion polling for the next Greek parliamentary election  (rev 1393295005)  window 2023-06-25 .. open
    + T00 rows= 360 [Voting intention estimates > Polling] selected
      T03 rows=   5 [Polling aggregations] no date column
      polls kept: 355  | start result: yes
-[GR] Opinion polling for the next Greek parliamentary election  (rev 1393152971)  window 2023-06-25 .. open
+[GR] Opinion polling for the next Greek parliamentary election  (rev 1393295005)  window 2023-06-25 .. open
    + T00 rows= 360 [Voting intention estimates > Polling] selected
      T03 rows=   5 [Polling aggregations] no date column
      polls kept: 355  | start result: yes
@@ -1305,8 +1305,8 @@
      T01 rows=  32 [Results] no date column
      polls kept: 29  | start result: yes | end result: yes
 [GR] history: 12 cycles, 1957 polls, 31 series, 10 government periods (7 matched to a series)
-[PL] Opinion polling for the next Polish parliamentary election  (rev 1392977928)  window 2023-10-15 .. open
-   + T02 rows= 142 [Poll results > 2026] selected
+[PL] Opinion polling for the next Polish parliamentary election  (rev 1393323647)  window 2023-10-15 .. open
+   + T02 rows= 143 [Poll results > 2026] selected
    + T03 rows= 141 [Poll results > 2025] selected
    + T04 rows= 108 [Poll results > 2024] selected
    + T05 rows=  18 [Poll results > 2023] selected
@@ -1320,9 +1320,9 @@
      T14 rows=   9 [Government approval ratings > School grade scale rankings] excluded heading
      T15 rows=  15 [Leadership polling > Law and Justice prime ministerial candidate prefe] excluded heading
      T16 rows=   6 [Leadership polling > Right-wing prime ministerial candidate preference] excluded heading
-     polls kept: 381  | start result: yes
-[PL] Opinion polling for the next Polish parliamentary election  (rev 1392977928)  window 2023-10-15 .. open
-   + T02 rows= 142 [Poll results > 2026] selected
+     polls kept: 382  | start result: yes
+[PL] Opinion polling for the next Polish parliamentary election  (rev 1393323647)  window 2023-10-15 .. open
+   + T02 rows= 143 [Poll results > 2026] selected
    + T03 rows= 141 [Poll results > 2025] selected
    + T04 rows= 108 [Poll results > 2024] selected
    + T05 rows=  18 [Poll results > 2023] selected
@@ -1336,7 +1336,7 @@
      T14 rows=   9 [Government approval ratings > School grade scale rankings] excluded heading
      T15 rows=  15 [Leadership polling > Law and Justice prime ministerial candidate prefe] excluded heading
      T16 rows=   6 [Leadership polling > Right-wing prime ministerial candidate preference] excluded heading
-     polls kept: 381  | start result: yes
+     polls kept: 382  | start result: yes
 [PL] Opinion polling for the 2023 Polish parliamentary election  (rev 1357240189)  window 2019-10-13 .. 2023-10-15
    + T00 rows=  58 [Poll results > Electoral alliances] selected
    + T01 rows= 185 [Poll results > 2023] selected
@@ -1416,7 +1416,7 @@
      polls kept: 18  | start result: yes | end result: yes
 [PL] history: unmapped party keys (top): [('Agreement (political party)', 210), ('United Poland', 175), ('Nonpartisan Local Government Activists', 69), ('AGROunia', 66), ('Poland Comes First', 55), ('Polish Coalition + Poland 2050', 53), ('Poland Together', 50), ('There is One Poland', 39), ('Solidarity (Polish trade union)', 36), ('AGROunia + Agreement (political party)', 36), ('Bezpartyjni Samorządowcy', 25), ('National Party of Retirees and Pensioners', 23), ('Centre Agreement', 17), ("Solidarity Citizens' Committee", 17), ('Liberal Democratic Congress', 17), ('Party X', 17), ('Movement for the Republic', 16), ("Peasants' Agreement", 16), ('Real Politics Union', 13), ('Nonpartisan local government activists', 13), ('Christian National Union', 11), ('Christian-Peasant Party', 9), ('Party of Christian Democrats', 9), ('Christian National Union + Christian-Peasant Party + Party of Christian Democrats + Conservative Party (Poland)', 6), ('Conservative Party (Poland)', 6)]
      [PL] government parties not matched to a series: ['Bielecki (Liberal Democratic Congress)']
-[PL] history: 10 cycles, 2785 polls, 22 series, 18 government periods (16 matched to a series)
+[PL] history: 10 cycles, 2786 polls, 22 series, 18 government periods (16 matched to a series)
 [CZ] Next Czech parliamentary election  (rev 1392117360)  window 2025-10-04 .. open
      T00 rows=   9 [Background > 2025 election] no date column
    + T01 rows=  33 [Opinion polls > Party polls] selected
@@ -1798,11 +1798,11 @@
      joint lists: Save Romania Union + Freedom, Unity and Solidarity Party x47 -> Save Romania Union; PRO Romania + Alliance of Liberals and Democrats (Romania) x17 -> PRO Romania
      joint lists: People's Movement Party + Force of the Right x6 -> Force of the Right; Social Democratic Party (Romania) + National Liberal Party ( x1 -> None; National Liberal Party (Romania) + Force of the Right x29 -> National Liberal Party (Romania)
 [RO] history: 3 cycles, 242 polls, 13 series, 12 government periods (11 matched to a series)
-[BG] Next Bulgarian parliamentary election  (rev 1392991204)  window 2026-04-19 .. open
+[BG] Next Bulgarian parliamentary election  (rev 1393371951)  window 2026-04-19 .. open
    + T00 rows=  15 [Opinion polls > Poll results] selected
      polls kept: 14  | start result: yes
      joint lists: We Continue the Change + Democratic Bulgaria x3 -> None
-[BG] Next Bulgarian parliamentary election  (rev 1392991204)  window 2026-04-19 .. open
+[BG] Next Bulgarian parliamentary election  (rev 1393371951)  window 2026-04-19 .. open
    + T00 rows=  15 [Opinion polls > Poll results] selected
      polls kept: 14  | start result: yes
 [BG] 2026 Bulgarian parliamentary election  (rev 1392658563)  window 2024-10-27 .. 2026-04-19
@@ -1966,10 +1966,10 @@
      joint lists: Party of Freedom and Justice + Movement of Free Citizens (Se x1 -> None; Do not let Belgrade drown + Together (Serbia) x1 -> None
      joint lists: Party of Freedom and Justice + Serbia Centre + People's Move x1 -> None; Serbia Must Not Stop + Socialist Party of Serbia x1 -> None; Party of Freedom and Justice + Serbia Centre x3 -> None; Green–Left Front + Democratic Party (Serbia) x2 -> None; New Democratic Party of Serbia + POKS + We – Power of the Pe x1 -> None
 [RS] history: 6 cycles, 176 polls, 28 series, 9 government periods (9 matched to a series)
-[ME] Next Montenegrin parliamentary election  (rev 1393185957)  window 2023-06-11 .. open
+[ME] Next Montenegrin parliamentary election  (rev 1393282435)  window 2023-06-11 .. open
    + T00 rows=  39 [Opinion polls] selected
      polls kept: 31  | start result: yes
-[ME] Next Montenegrin parliamentary election  (rev 1393185957)  window 2023-06-11 .. open
+[ME] Next Montenegrin parliamentary election  (rev 1393282435)  window 2023-06-11 .. open
    + T00 rows=  39 [Opinion polls] selected
      polls kept: 31  | start result: yes
 [ME] 2023 Montenegrin parliamentary election  (rev 1386674112)  window 2020-08-30 .. 2023-06-11
